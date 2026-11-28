@@ -26,7 +26,7 @@
 		<div class="row"><dt>Wallpaper</dt><dd>Your picture — and its colors for the whole desktop, if you like.</dd></div>
 		<div class="row"><dt>Accessibility</dt><dd>Bigger text, more contrast, less transparency, less motion.</dd></div>
 		<div class="row"><dt>Animations</dt><dd>How fast things move, from snappy to off.</dd></div>
-		<div class="row"><dt>Layout</dt><dd>How windows tile, the space around them, the top bar, and the dock's options.</dd></div>
+		<div class="row"><dt>Layout</dt><dd>How windows tile, the space around them, the top bar — on top with the dock below, or merged into one bar at the bottom — and the dock's options.</dd></div>
 		<div class="row"><dt>Window rules</dt><dd>Always open an app on a chosen workspace, or make it float.</dd></div>
 		<div class="row"><dt>Displays</dt><dd>Resolution, scale, where each display sits — and, with two or more, separate or shared workspaces.</dd></div>
 		<div class="row"><dt>Networking · Bluetooth</dt><dd>Wi-Fi, wired and saved networks; pair and connect devices.</dd></div>

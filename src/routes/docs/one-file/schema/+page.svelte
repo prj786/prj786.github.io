@@ -115,9 +115,17 @@ base00 = "#282828"
 		36, 40 or 48px, and text size 130% moves the icons one size up. The older <code>size</code> key
 		is gone; a <code>size = "large"</code> left in an older file still reads as large icons.
 	</p>
+	<p>
+		<code>layout</code> (ewe 0.52): <code>split</code>, the default — the bar on top, the dock at
+		the bottom — or <code>merged</code>: one full-width bar at the bottom, like the Windows
+		taskbar. The dock's apps and workspaces sit on its left, the status and the clock on its
+		right. It is 48px tall, 56px with large icons. ewe Settings → Layout → Top bar →
+		<em>Bar and dock</em>.
+	</p>
 	<Code
 		code={`[desktop.bar]
-icon_size = "large"   # 56px`}
+icon_size = "large"   # 56px
+layout = "merged"     # one bar at the bottom`}
 		copyable={false}
 	/>
 </section>

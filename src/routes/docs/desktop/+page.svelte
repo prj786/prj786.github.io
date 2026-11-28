@@ -21,7 +21,7 @@
 <section>
 	<h2>Around the screen</h2>
 	<dl class="rows">
-		<div class="row"><dt>The bar</dt><dd>Along the top: your workspaces, the window you're in, the clock, and the status of Wi-Fi, sound and battery. Click the status for Quick settings. Too many icons? ewe Settings → Layout → <strong>Fold the extras</strong> tucks the tray and the plugin buttons behind an arrow — click it to show them.</dd></div>
+		<div class="row"><dt>The bar</dt><dd>Along the top: your workspaces, the window you're in, the clock, and the status of Wi-Fi, sound and battery. Click the status for Quick settings. Too many icons? ewe Settings → Layout → <strong>Fold the extras</strong> tucks the tray and the plugin buttons behind an arrow — click it to show them. Prefer one bar? Layout → Top bar → <strong>Bar and dock: Merged</strong> puts the bar at the bottom, full width, like the Windows taskbar, with the dock's apps and workspaces on its left.</dd></div>
 		<div class="row"><dt>The launcher</dt><dd><kbd>Super</kbd>+<kbd>D</kbd>. Type to find an app, a file or a folder. Press the key again to close it.</dd></div>
 		<div class="row"><dt>Quick settings</dt><dd><kbd>Super</kbd>+<kbd>N</kbd>. Wi-Fi, Bluetooth, sound, Do not disturb, your calendar, your notifications, the battery, and lock, sign out or shut down. <a href="#quick-settings">More below →</a></dd></div>
 		<div class="row"><dt>Notifications</dt><dd>They pop up in the corner, with buttons and a reply field when the app offers them, and wait in Quick settings until you clear them.</dd></div>
