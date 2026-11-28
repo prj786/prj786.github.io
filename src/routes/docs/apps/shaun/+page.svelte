@@ -15,7 +15,8 @@
 <p class="eyebrow">Apps</p>
 <h1>Shaun, your desktop companion.</h1>
 <p class="lede">
-	Shaun lives in a small notch under the top bar. It shows what your AI agents are doing and lets you
+	Shaun lives in a small notch under the top bar (at the top of the screen when the bar and dock are
+	merged at the bottom). It shows what your AI agents are doing and lets you
 	answer them without leaving your work. Open it for a glance at what needs you, a few quick
 	switches, and a chat that knows ewe, plays your music, looks things up and changes settings when
 	you ask.
