@@ -42,7 +42,7 @@
 			<p class="hosted">
 				The button opens the GitHub release, where the image is in two <code>.part</code> files
 				(GitHub caps a file at 2 GiB). <a href="#mirrors">Joining them</a> is one command. A
-				one-file download arrives with the next image.
+				one-file download is not ready yet.
 			</p>
 		{/if}
 	</div>

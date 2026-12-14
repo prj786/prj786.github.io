@@ -34,7 +34,7 @@ export const ISO_URL = `https://archive.org/download/${IA_ITEM}/${ISO_FILE}`;
 export const SUMS_URL = `https://archive.org/download/${IA_ITEM}/SHA256SUMS`;
 
 /** Rounded, for the button. Exact bytes are in SHA256SUMS beside the image. */
-export const ISO_SIZE = '@@ISO_SIZE@@';
+export const ISO_SIZE = '2.7 GB';
 
 /** The GitHub release for this tag — split parts, notes, source. */
 export const RELEASE_URL = `https://github.com/prj786/ewe-os/releases/tag/v${VERSION}`;
