@@ -1,103 +1,110 @@
 <script>
 	import Callout from '$lib/docs/Callout.svelte';
-	import Code from '$lib/docs/Code.svelte';
 	import PageNav from '$lib/docs/PageNav.svelte';
 </script>
 
 <svelte:head>
-	<title>ewe Browser — ewe docs</title>
+	<title>ewe Web — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe Browser, ewe's own web browser: tabs and workspaces, passwords from ewe Safe, gestures, privacy settings, history and sync, downloads, spell checking, and your files and music in the same window."
+		content="ewe Web, ewe's web browser: Firefox's engine in an ewe window. Tabs in a sidebar, workspaces, split view, Peek, a home page, downloads in the dock, logins from ewe Safe, and browsing from your other computer."
 	/>
 </svelte:head>
 
 <p class="eyebrow">Apps</p>
-<h1>ewe Browser.</h1>
+<h1>ewe Web.</h1>
 <p class="lede">
-	ewe's own web browser. The web, your files, your PDFs and your music in one window, in your
-	desktop's colors and fonts. <kbd>Super</kbd>+<kbd>B</kbd> opens it. New installs open links in it;
-	on a machine set up before it arrived, pick it in ewe Settings → Default apps.
+	ewe's web browser. Inside is Firefox's engine, so websites work as they do in Firefox. Around it is
+	an ewe window in your desktop's colors, light or dark. It comes with ewe and updates with the rest
+	of the system. <kbd>Super</kbd>+<kbd>B</kbd> brings it up.
 </p>
+
+<Callout title="ewe Browser is gone">
+	<p>
+		ewe Web replaced the old ewe Browser. Since ewe 0.57.1 the update, <code>sudo pacman -Syu</code>,
+		asks to replace ewe Browser and removes it. Your old bookmarks and history are not deleted: they
+		stay in <code>~/.config/ewe-browser</code>, and in your Nextcloud if you synced them. ewe Web
+		can't bring them over yet.
+	</p>
+</Callout>
 
 <section>
 	<h2>Find your way around</h2>
 	<dl class="rows">
-		<div class="row"><dt>Tabs</dt><dd>Down the left side. Drag one to move it, pin the ones you always keep open. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> collapses the column.</dd></div>
-		<div class="row"><dt>The bottom bar</dt><dd>A thin bar along the bottom: your workspaces on the left; Bookmarks, Downloads, History, Music, Files and Settings on the right.</dd></div>
-		<div class="row"><dt>Workspaces</dt><dd>Separate sets of tabs — work, home, a trip you are planning. Click one to switch. <strong>+</strong> starts a new one. Double-click a name to rename it; right-click to change its color or remove it. Drag a tab onto a workspace to move it there.</dd></div>
-		<div class="row"><dt>Home</dt><dd>Where a new workspace starts: one field for a search, an address or a folder, your folders, and what you opened recently.</dd></div>
-		<div class="row"><dt>Command palette</dt><dd><kbd>Ctrl</kbd>+<kbd>K</kbd>. Type to find an open tab, a bookmark or a page you visited, or to search the web.</dd></div>
-		<div class="row"><dt>Site search</dt><dd>Start with <code>@</code> and a site's name — <code>@zara men's shoes</code> — and you land on that site's own results.</dd></div>
+		<div class="row"><dt>Tabs</dt><dd>In a sidebar on the left, with the page beside it. Drag a tab to move it. Drop a tab on another one to make a group.</dd></div>
+		<div class="row"><dt>Pinned sites</dt><dd>Small tiles at the top of the sidebar. Drag a tab up there to pin it. They load when you first open them.</dd></div>
+		<div class="row"><dt>Workspaces</dt><dd>Separate sets of tabs, each in its own color — work, home, a trip. Their marks sit at the bottom of the sidebar; <strong>+</strong> starts a new one. <kbd>Alt</kbd>+<kbd>1</kbd> to <kbd>9</kbd> switch, and so does a four-finger swipe.</dd></div>
+		<div class="row"><dt>Open something</dt><dd><kbd>Ctrl</kbd>+<kbd>T</kbd> opens a search box over the page, like ewe's launcher. Type an address or a search. Before you type, it shows the sites you visit most. <kbd>Shift</kbd>+<kbd>Enter</kbd> opens your pick beside the page.</dd></div>
+		<div class="row"><dt>Address</dt><dd><kbd>Ctrl</kbd>+<kbd>L</kbd>. The field shows the site's name; click it for the full address.</dd></div>
+		<div class="row"><dt>Home</dt><dd>A search field and up to eight sites you visit most. The <strong>×</strong> on a tile keeps that site off the page.</dd></div>
+		<div class="row"><dt>More room</dt><dd><kbd>Ctrl</kbd>+<kbd>B</kbd> hides the sidebar; touch the left edge of the window to bring it back. <kbd>F11</kbd> gives the page the whole screen.</dd></div>
+		<div class="row"><dt>Back and forward</dt><dd>A two-finger swipe on the touchpad, or the mouse's side buttons.</dd></div>
+	</dl>
+	<p><a href="/docs/shortcuts/">The desktop's own keys →</a></p>
+</section>
+
+<section>
+	<h2>Two pages at once</h2>
+	<dl class="rows">
+		<div class="row"><dt>Split view</dt><dd>Drag a tab onto the page and let go on its left or right half. The two pages sit side by side. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> picks a tab or an address for the other half; press it again to go back to one page.</dd></div>
+		<div class="row"><dt>Peek</dt><dd><kbd>Alt</kbd>-click a link. It opens over the page you are on. <kbd>Esc</kbd> closes it, or open it as a tab or side by side.</dd></div>
 	</dl>
 </section>
 
 <section>
 	<h2>Passwords with ewe Safe</h2>
 	<dl class="rows">
-		<div class="row"><dt>Sign in</dt><dd>Click a login field and ewe Safe lists the logins it has for the site. Pick one and it fills. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>L</kbd> opens the same list.</dd></div>
-		<div class="row"><dt>Save</dt><dd>When you sign in or sign up with a new password, the browser asks to save it to ewe Safe, or to update the old one. If ewe Safe is locked, <em>Unlock and save</em> does both.</dd></div>
-		<div class="row"><dt>Passkeys</dt><dd>Sites that offer passkeys can save one in ewe Safe and sign you in with it.</dd></div>
-		<div class="row"><dt>Cards and addresses</dt><dd>Fill from ewe Safe the same way. Cards fill only on secure pages, and ewe Safe may ask for your password first.</dd></div>
+		<div class="row"><dt>Sign in</dt><dd>On a site ewe Safe has a login for, its list shows under the username field by itself. Pick one and both fields fill. If ewe Safe is locked, it offers to unlock.</dd></div>
+		<div class="row"><dt>Sign up</dt><dd>A new password field offers <em>Use a strong password</em>, made by ewe Safe.</dd></div>
+		<div class="row"><dt>Save</dt><dd>After you sign in or sign up, ewe Web asks to save the login to ewe Safe: <em>Save</em>, <em>Not now</em> or <em>Never for this site</em>. A changed password offers <em>Update</em>.</dd></div>
 	</dl>
 	<Callout>
 		<p>
-			ewe Safe is the only password manager the browser uses. Known password-manager extensions are
+			ewe Safe is the only password manager in ewe Web. Firefox's own password and form saving is
 			turned off, so your passwords live in one place. <a href="/docs/apps/safe/">About ewe Safe →</a>
 		</p>
 	</Callout>
 </section>
 
 <section>
-	<h2>Swipes, clicks and keys</h2>
+	<h2>Downloads</h2>
 	<dl class="rows">
-		<div class="row"><dt>Two fingers</dt><dd>Swipe sideways on the touchpad to go back or forward.</dd></div>
-		<div class="row"><dt>Four fingers</dt><dd>While the browser is in front, swipe sideways for the next or previous workspace.</dd></div>
-		<div class="row"><dt>Mouse buttons</dt><dd>The side buttons go back and forward.</dd></div>
-		<div class="row"><dt>Right-click</dt><dd>Links, images, selected text and the page each have their own menu. On a video link, a video or a video page — YouTube, Twitch and many more — <em>Play in ewe Player</em> plays it in its own window.</dd></div>
-		<div class="row"><dt>Spell checking</dt><dd>In the languages you chose in ewe Settings → Language. Right-click a word for suggestions, <em>Add to dictionary</em> or <em>Ignore</em>. Settings → Browsing → Spelling turns it off. A few languages, Georgian among them, aren't checked here yet; the page says which.</dd></div>
-		<div class="row"><dt>Find in page</dt><dd><kbd>Ctrl</kbd>+<kbd>F</kbd> shows how many matches there are; <kbd>Ctrl</kbd>+<kbd>G</kbd> goes to the next one.</dd></div>
-		<div class="row"><dt>Shortcuts</dt><dd>The usual ones work: <kbd>Ctrl</kbd>+<kbd>T</kbd> a new tab, <kbd>Ctrl</kbd>+<kbd>W</kbd> closes it, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd> brings it back, <kbd>Ctrl</kbd>+<kbd>L</kbd> the address. Every shortcut can be changed in Settings → Keyboard shortcuts.</dd></div>
-	</dl>
-	<p><a href="/docs/shortcuts/">The desktop's own keys →</a></p>
-</section>
-
-<section>
-	<h2>Privacy and security</h2>
-	<p>All of it is in Settings → Privacy and security.</p>
-	<dl class="rows">
-		<div class="row"><dt>Third-party cookies</dt><dd>Blocked from the start.</dd></div>
-		<div class="row"><dt>Data sharing</dt><dd>Sites are asked not to sell or share your data. On from the start.</dd></div>
-		<div class="row"><dt>Secure DNS</dt><dd>Looks sites up over an encrypted connection. Off until you pick a provider.</dd></div>
-		<div class="row"><dt>HTTPS-Only</dt><dd>Warns you before a page that is not secure opens. Off until you choose.</dd></div>
-		<div class="row"><dt>Site permissions</dt><dd>A site that wants your camera, microphone, location or notifications has to ask, and your answer is remembered. Click the lock beside the address to see or change what a site may do.</dd></div>
+		<div class="row"><dt>The list</dt><dd>A button at the bottom of the sidebar, while there are downloads. A ring goes round it while one runs. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Y</kbd> opens it too: pause, resume, cancel, try again, or show the file in its folder.</dd></div>
+		<div class="row"><dt>The dock</dt><dd>With the Dock plugin, the dock shows ewe Web's downloads as well. <a href="/docs/plugins/built-in/">The Dock →</a></dd></div>
 	</dl>
 </section>
 
 <section>
-	<h2>History, sync and downloads</h2>
-	<dl class="rows">
-		<div class="row"><dt>History</dt><dd><kbd>Ctrl</kbd>+<kbd>H</kbd>. Search it, delete from it, or choose in Settings how long it is kept.</dd></div>
-		<div class="row"><dt>Sync</dt><dd>Turn on <em>Sync with Nextcloud</em> in Settings and your bookmarks, history, open tabs, shortcuts and look follow you to your other ewe computers. Tabs open on those computers show on the history page. <a href="/docs/account/nextcloud/">Your Nextcloud →</a></dd></div>
-		<div class="row"><dt>Downloads</dt><dd><kbd>Ctrl</kbd>+<kbd>J</kbd>, or Downloads in the bottom bar. With the Dock plugin, the dock shows a ring while a download runs; click it to open the file or show it in its folder. <a href="/docs/plugins/built-in/">The Dock →</a></dd></div>
-		<div class="row"><dt>Bookmarks</dt><dd><kbd>Ctrl</kbd>+<kbd>D</kbd> bookmarks the page. Coming from Chrome? Settings → Bookmarks → Import brings yours over.</dd></div>
-	</dl>
-</section>
-
-<section>
-	<h2>More than the web</h2>
-	<dl class="rows">
-		<div class="row"><dt>Files</dt><dd><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd>, or Files in the bottom bar. A file manager with your places, your Nextcloud and your drives: copy, move, trash, compress and extract. Settings → Files can make it open your folders, too.</dd></div>
-		<div class="row"><dt>Pictures, video and PDFs</dt><dd>Open right in the window, and you can step through the rest of the folder.</dd></div>
-		<div class="row"><dt>Music</dt><dd><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>. Your Music folder by album, artist and song, with a queue, shuffle and repeat. The desktop's media controls and media keys work with it.</dd></div>
-		<div class="row"><dt>Extensions</dt><dd>From the Chrome Web Store: open one and press <em>Add to ewe Browser</em> under the address field.</dd></div>
-	</dl>
+	<h2>Browse from another computer</h2>
 	<p>
-		The browser also has a command line, for scripts. Every command answers in JSON;
-		<code>ewe-browser help</code> lists them all.
+		Pair another of your ewe computers in Quick settings → <em>Sharing</em>. Then <strong>+</strong> at
+		the bottom of the sidebar offers <em>Browse from another computer</em>. Pick one, and a workspace
+		named after it opens. Its pages load through that computer, with their own cookies and sign-ins.
+		A line under its name says whether it is connected; if not, <em>Try again</em>.
 	</p>
-	<Code code={`ewe-browser open ~/Documents                    # a folder, a file, an address or a search
-ewe-browser search "men's shoes" --site zara    # a site's own results`} />
+</section>
+
+<section>
+	<h2>Privacy</h2>
+	<dl class="rows">
+		<div class="row"><dt>Nothing to Mozilla</dt><dd>No usage data, no studies, no Mozilla account, no sponsored tiles, no Pocket.</dd></div>
+		<div class="row"><dt>No Google</dt><dd>Google Safe Browsing is off; ewe ships nothing from Google. When a site asks for your location and you allow it, the location comes from BeaconDB, an open service.</dd></div>
+		<div class="row"><dt>Light or dark</dt><dd>Websites get the same light or dark as your desktop.</dd></div>
+		<div class="row"><dt>Your data</dt><dd>Bookmarks, history and open tabs stay on this computer. ewe Web does not sync them yet.</dd></div>
+	</dl>
+</section>
+
+<section>
+	<h2>Settings and the rest</h2>
+	<dl class="rows">
+		<div class="row"><dt>Settings</dt><dd>Firefox's own settings, in ewe's look. Passwords, the browser's theme and <em>Make default</em> are not there: ewe Safe and ewe Settings do those. The default browser is in ewe Settings → Default apps.</dd></div>
+		<div class="row"><dt>Your ewe account</dt><dd>The button at the bottom left of the sidebar shows who is signed in to ewe. It opens ewe Sync.</dd></div>
+		<div class="row"><dt>From another browser</dt><dd>Settings → Account and sync can import bookmarks and history from another browser.</dd></div>
+		<div class="row"><dt>Add-ons</dt><dd>From addons.mozilla.org, as in Firefox.</dd></div>
+		<div class="row"><dt>Spelling</dt><dd>Right-click a word for suggestions. ewe Web checks with the dictionaries on your computer; ewe Settings → Language → Spell checking adds more.</dd></div>
+		<div class="row"><dt>Memory</dt><dd>When the computer runs low on memory, a tab you haven't looked at for a while goes to sleep. It loads again when you open it.</dd></div>
+		<div class="row"><dt>Its own profile</dt><dd><code>~/.mozilla/ewe-web</code>. It shares nothing with Firefox.</dd></div>
+	</dl>
 </section>
 
 <PageNav />

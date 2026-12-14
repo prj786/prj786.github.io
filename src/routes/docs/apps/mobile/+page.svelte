@@ -24,7 +24,7 @@
 <section>
 	<h2>Set it up</h2>
 	<dl class="rows">
-		<div class="row"><dt>Install</dt><dd><code>sudo pacman -S ewe-mobile</code>, or tick it on the installer's Apps screen. It brings <code>kdeconnect</code> and <code>sshfs</code>. Then open ewe Mobile from the launcher.</dd></div>
+		<div class="row"><dt>Install</dt><dd>Every new install has it (ewe OS 0.19 and later): open ewe Mobile from the launcher. On an older install, <code>sudo pacman -S ewe-mobile</code>. It brings <code>kdeconnect</code> and <code>sshfs</code>.</dd></div>
 		<div class="row"><dt>On the phone</dt><dd>Install KDE Connect — from Google Play or F-Droid; on an iPhone, the App Store.</dd></div>
 		<div class="row"><dt>Pair</dt><dd>Open the app on the same Wi-Fi as this computer. In ewe Mobile, choose the phone under <em>Devices</em> and accept on it. Both show the same key: check that they match.</dd></div>
 		<div class="row"><dt>The Phone plugin</dt><dd>The bar's phone glyph and the Quick settings page come from the Phone plugin, a separate install: <strong>Komble → Plugins → Phone</strong>. <a href="/docs/plugins/built-in/#talk">Built-in plugins →</a></dd></div>

@@ -17,7 +17,7 @@
 	<title>Features — ewe</title>
 	<meta
 		name="description"
-		content="Everything ewe OS does, in short: the installer, the desktop, ewe Browser, ewe Safe, ewe Mail, Shaun, Komble, ewe Settings, ewe Sync, seventeen plugins you choose, theming, your Nextcloud account and the quiet system parts."
+		content="Everything ewe OS does, in short: the installer, the desktop, ewe Web, ewe Safe, ewe Mail, Shaun, Komble, ewe Settings, ewe Sync, seventeen plugins you choose, theming, your Nextcloud account and the quiet system parts."
 	/>
 </svelte:head>
 
@@ -39,7 +39,7 @@
 		<dl class="rows">
 			<div class="row">
 				<dt><Icon name="hard-drive" size={16} />An installer that asks little</dt>
-				<dd>Keyboard, place, disk, your account, your plugins. ewe decides the rest and shows you everything before it writes a byte. <a href="/docs/install/">Install →</a></dd>
+				<dd>Keyboard, place, disk, your account, your plugins. ewe decides the rest and shows you everything before it writes a byte. All ten of ewe's apps come with it. <a href="/docs/install/">Install →</a></dd>
 			</div>
 			<div class="row">
 				<dt><Icon name="usb" size={16} />Try it first</dt>
@@ -91,10 +91,14 @@
 	<section id="apps">
 		<p class="eyebrow">Apps</p>
 		<h2>Made by ewe, where it matters.</h2>
+		<p>
+			Every new install has them all, with ewe Files, ewe Player and ewe Viewer — except Shaun, which
+			comes with its plugin.
+		</p>
 		<dl class="rows">
 			<div class="row">
-				<dt><Icon name="compass" size={16} />ewe Browser</dt>
-				<dd>The web, your files, PDFs and music in one window. Workspaces, site search, and ewe Safe built in. <a href="/docs/apps/browser/">More →</a></dd>
+				<dt><Icon name="compass" size={16} />ewe Web</dt>
+				<dd>The browser: Firefox's engine in an ewe window. Tabs in a sidebar, workspaces, split view, and ewe Safe built in. <a href="/docs/apps/browser/">More →</a></dd>
 			</div>
 			<div class="row">
 				<dt><Icon name="vault" size={16} />ewe Safe</dt>
@@ -173,7 +177,7 @@
 		<h2>Your Nextcloud, not ours.</h2>
 		<p>
 			Sign in to <strong>any Nextcloud</strong> and your settings, calendar and files follow you. ewe Safe
-			and ewe Browser can sync through it too. You sign in on your own server's page; ewe never sees
+			can keep your passwords there too. You sign in on your own server's page; ewe never sees
 			your password.
 		</p>
 		<p class="note">

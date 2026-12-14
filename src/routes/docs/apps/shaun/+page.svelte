@@ -86,7 +86,6 @@
 		<div class="row"><dt>This computer</dt><dd>“how much battery do I have”, “why is my laptop slow”, “what's eating my disk”.</dd></div>
 		<div class="row"><dt>Timers and sums</dt><dd>“remind me in 10 minutes to call mum”, “what is 15% of 80”, “convert 10 km to miles”, “what time is it in tokyo”.</dd></div>
 		<div class="row"><dt>ewe Safe</dt><dd>“copy my GitHub password”. ewe Safe copies it and clears it later; Shaun never sees it. <a href="/docs/apps/safe/">About ewe Safe →</a></dd></div>
-		<div class="row"><dt>ewe Browser</dt><dd>“open github.com”, “search men's shoes on zara”, “show my tabs”. <a href="/docs/apps/browser/">About ewe Browser →</a></dd></div>
 		<div class="row"><dt>Two at once</dt><dd>“dnd on and set a timer for 25 minutes”. Up to three things, with one Undo.</dd></div>
 	</dl>
 	<p>

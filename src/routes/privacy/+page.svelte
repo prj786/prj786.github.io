@@ -1,6 +1,6 @@
 <script>
 	import { ISSUES } from '$lib/nav.js';
-	const UPDATED = '23 October 2026';
+	const UPDATED = '14 December 2026';
 </script>
 
 <svelte:head>
@@ -62,7 +62,7 @@
 			choose the server — one you run, or a hosted provider — and ewe uses Nextcloud's own browser
 			login: your server's page authenticates you, and ewe receives an <em>app password</em> scoped
 			to your account. ewe never sees or stores your real password. With that account ewe does
-			these three things, plus what ewe Safe and ewe Browser store there if you ask them to (below):
+			these three things, plus what ewe Safe stores there if you ask it to (below):
 		</p>
 		<dl class="rows">
 			<div class="row">
@@ -99,7 +99,7 @@
 	</section>
 
 	<section>
-		<h2>ewe Safe, ewe Browser and Shaun (optional)</h2>
+		<h2>ewe Safe, ewe Web and Shaun</h2>
 		<dl class="rows">
 			<div class="row">
 				<dt>ewe Safe</dt>
@@ -110,10 +110,14 @@
 				</dd>
 			</div>
 			<div class="row">
-				<dt>ewe Browser</dt>
+				<dt>ewe Web</dt>
 				<dd>
-					If you turn on <em>Sync with Nextcloud</em>, your bookmarks, history, open tabs and browser
-					settings are kept in your account. Otherwise they stay on your computer.
+					Your bookmarks, history and open tabs stay on your computer; ewe Web does not sync them.
+					It sends nothing to Mozilla on its own — no usage data, no studies — and Google Safe
+					Browsing is off. If a site asks for your location and you allow it, the location comes
+					from BeaconDB, an open location service. If you used the old ewe Browser's
+					<em>Sync with Nextcloud</em>, what it saved stays in your account, in the
+					<code>ewe/browser</code> folder, until you delete it.
 				</dd>
 			</div>
 			<div class="row">

@@ -22,7 +22,7 @@ export const ADDONS = [
 		icon: 'dock',
 		group: 'desk',
 		blurb: 'A dock along the bottom of the screen: your apps, your workspaces, minimized windows and downloads. With the Phone plugin, a Phone button too.',
-		use: 'Click an app to open it. A minimized window (Super+Z) waits here as a small picture — click it to bring it back. The ring at the end shows ewe Browser downloads. The Phone button, once a phone is paired, opens the phone’s apps and folders.',
+		use: 'Click an app to open it. A minimized window (Super+Z) waits here as a small picture — click it to bring it back. The ring at the end shows ewe Web’s downloads. The Phone button, once a phone is paired, opens the phone’s apps and folders.',
 		settings: 'Auto-hide, icon size, and which screens show it: the main one (the default), all of them — the others get a small dock with just their own workspaces and minimized windows — or none.'
 	},
 	{
