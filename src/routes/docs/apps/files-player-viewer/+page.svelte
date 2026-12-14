@@ -7,14 +7,14 @@
 	<title>ewe Files, ewe Player, ewe Viewer — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe's own apps for folders, video and music, documents and pictures: ewe Files, ewe Player and ewe Viewer, in the ewe Browser look, following your theme. Video links from YouTube and other sites, subtitles in any language, iPhone photos."
+		content="ewe's own apps for folders, video and music, documents and pictures: ewe Files, ewe Player and ewe Viewer, in ewe's own look, following your theme. Video links from YouTube and other sites, subtitles in any language, iPhone photos."
 	/>
 </svelte:head>
 
 <p class="eyebrow">Apps</p>
 <h1>Files, Player, Viewer.</h1>
 <p class="lede">
-	Folders, video and music, documents and pictures open in ewe's own apps. They look like ewe Browser,
+	Folders, video and music, documents and pictures open in ewe's own apps. They look like the rest of ewe,
 	follow your colours and text size, and close completely when you close them. File names, song
 	titles and tabs in Arabic or Hebrew read right to left, as they should.
 </p>
@@ -37,7 +37,7 @@
 	<h2>ewe Player</h2>
 	<dl class="rows">
 		<div class="row"><dt>Video</dt><dd>Nearly every format plays, with hardware decoding on Intel and AMD. Subtitles from the file or next to it, other audio tracks, speed, a small player that stays on top, and it remembers where you stopped.</dd></div>
-		<div class="row"><dt>Links</dt><dd>Videos from YouTube, Twitch and many other sites play too. <kbd>Ctrl</kbd>+<kbd>L</kbd> (<em>Open URL…</em>) takes a link, and in ewe Browser a right-click offers <em>Play in ewe Player</em>. If a site can't be played here, ewe Player says why and offers <em>Open in ewe Browser</em>.</dd></div>
+		<div class="row"><dt>Links</dt><dd>Videos from YouTube, Twitch and many other sites play too. <kbd>Ctrl</kbd>+<kbd>L</kbd> (<em>Open URL…</em>) takes a link. If a site can't be played here, ewe Player says why and offers <em>Open in ewe Web</em>.</dd></div>
 		<div class="row"><dt>Languages</dt><dd>Audio and subtitle tracks are named in their own language — English, Русский, ქართული. A file with several tracks starts in your display language, or in the <em>Preferred language</em> you pick in either menu. Subtitles in any language read right; if one still looks garbled, <em>Subtitle encoding</em> picks another.</dd></div>
 		<div class="row"><dt>Music</dt><dd>Your Music folder as albums, artists and songs, with search, a queue, shuffle, repeat and playlists.</dd></div>
 		<div class="row"><dt>Media keys</dt><dd>The keyboard's play and skip keys and the dock's now-playing control it.</dd></div>

@@ -84,30 +84,35 @@
 			<code>Super+N</code>, try Komble, change the accent. One difference from an installed ewe: the
 			stick carries the <a href="/docs/plugins/built-in/">Dock plugin</a> so the installer has somewhere to
 			sit — your install starts without it unless you pick it. Nothing is written to your disks
-			until you press the red Install button on the Summary screen.
+			until you press <em>Erase … and install ewe</em> on the Summary screen.
 		</p>
 	</section>
 
 	<section>
 		<p class="eyebrow">Step 4</p>
 		<h2>Eleven screens, most of them one click.</h2>
+		<p>
+			The steps are on the left, with a check on each one you have answered; click one to go back.
+			<strong>Next</strong> is at the bottom right. <strong>Quit</strong>, at the bottom left, closes
+			the installer before anything starts.
+		</p>
 		<ol class="steps">
 			<li><span class="n">1</span><div><h3>Language</h3><p>Every language, named in its own words, with a search. It suggests everything after it: keyboard, region, date formats, spell checking, and typing for Chinese, Japanese, Korean and more.</p></div></li>
 			<li><span class="n">2</span><div><h3>Keyboard</h3><p>The layouts your language uses, with a field to test them. A language that doesn't type a–z gets English (US) first, so your password types the same everywhere; Super+Space switches.</p></div></li>
 			<li><span class="n">3</span><div><h3>Network</h3><p>The install downloads the system, so this screen waits for a connection. A cable just works; Wi-Fi is joined here.</p></div></li>
 			<li><span class="n">4</span><div><h3>Time &amp; place</h3><p>Your timezone, detected — two providers have to agree, and you always see what was picked — and how dates, times and numbers look, with an example.</p></div></li>
 			<li><span class="n">5</span><div><h3>Disk</h3><p>Pick a disk. <strong>The whole disk is erased</strong>; you're warned here and again at the end.</p></div></li>
-			<li><span class="n">6</span><div><h3>Your login</h3><p>Name, username, password, computer name.</p></div></li>
+			<li><span class="n">6</span><div><h3>Your login</h3><p>Your name, a username, a password typed twice so a typo can't lock you out, and a name for the computer. The screen tells you right away if a name won't work.</p></div></li>
 			<li><span class="n">7</span><div><h3>Your ewe account</h3><p>Optional. Sign in to your Nextcloud and your settings, folders and apps come back with you — or skip it.</p></div></li>
 			<li><span class="n">8</span><div><h3>Plugins</h3><p>The dock, ewe Safe, Shaun, music, mail and <a href="/docs/plugins/built-in/">twelve more</a> — the plugins ewe ships but does not install until you ask. Nothing is pre-checked; Komble has every one of them later.</p></div></li>
-			<li><span class="n">9</span><div><h3>Apps</h3><p>Optional. Popular apps for day one, and ewe Mobile, unchecked. The ones from Arch's repositories install with the system; the rest wait in Komble after you sign in, so nothing is built from the AUR without you looking.</p></div></li>
-			<li><span class="n">10</span><div><h3>Summary</h3><p>Everything you chose, plugins and apps included, everything ewe decided, and the only Install button in the flow.</p></div></li>
-			<li><span class="n">11</span><div><h3>Install</h3><p>Streamed progress — the system, the desktop, an update, your language, plugins and apps — then reboot. Pull the stick when the screen goes dark.</p></div></li>
+			<li><span class="n">9</span><div><h3>Apps</h3><p>All ten of ewe's apps come with every install: ewe Web, ewe Files, ewe Player, ewe Viewer, ewe Mail, ewe Safe, ewe Mobile, ewe Sync, ewe Settings and Komble. Nothing to tick. Then, if you like, popular apps for day one. The ones from Arch's repositories install with the system; the rest wait in Komble after you sign in, so nothing is built from the AUR without you looking.</p></div></li>
+			<li><span class="n">10</span><div><h3>Summary</h3><p>Everything you chose, ewe's apps, plugins and apps included, and everything ewe decided. The only install button in the flow sits at the bottom, always in sight, and names the disk it erases.</p></div></li>
+			<li><span class="n">11</span><div><h3>Install</h3><p>A progress bar that says what it is doing, in words — the system, ewe and its apps, an update, your language, plugins and apps. Then <em>Restart now</em>. Pull the stick when the screen goes dark.</p></div></li>
 		</ol>
 		<Installer />
 		<p class="figcap">
 			The Summary screen: what you chose, what ewe decided, and the only button in the flow that writes
-			anything. First login then runs a short welcome flow — network, waiting updates, an optional
+			anything — it names the disk it erases. First login then runs a short welcome flow — network, waiting updates, an optional
 			<a href="/how/">restore from your Nextcloud</a>, your plugins if you skipped them here, and a
 			sixty-second tour.
 		</p>
@@ -154,11 +159,12 @@
 			ewe's desktop is a normal package in a normal pacman repository. Add <code>[ewe]</code> to your
 			<code>/etc/pacman.conf</code> as described in <a href={PKG_REPO}>the repo's README</a>, then:
 		</p>
-		<Command value="sudo pacman -S ewe" />
+		<Command value="sudo pacman -S ewe ewe-safe ewe-mobile" />
 		<p>
-			That pulls the whole desktop and its dependencies onto your existing system — the DE, the
-			software manager and the settings app, but not the installer's decisions, since your disk
-			layout is already yours. Then <code>ewe-setup</code> deploys it for your user,
+			That pulls the whole desktop, ewe's ten apps and their dependencies onto your existing system,
+			but not the installer's decisions, since your disk layout is already yours. ewe Safe and ewe
+			Mobile are the two apps the <code>ewe</code> package doesn't bring by itself: leave them out if
+			you don't want them. Then <code>ewe-setup</code> deploys it for your user,
 			<code>bash /usr/share/ewe/install.sh --no-packages</code> — run as your user, not with
 			<code>sudo</code> — sets up the greeter and the splash, and <code>ewe-plugin install</code>
 			adds the <a href="/docs/plugins/built-in/">plugins</a> you want.

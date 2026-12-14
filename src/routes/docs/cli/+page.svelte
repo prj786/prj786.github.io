@@ -90,7 +90,7 @@ ewe-conf sync-status`}
 		<div class="row"><dt>Type in another language</dt><dd>ewe Settings → Keyboard and mouse → Typing in other languages; <code>ewe-ime status</code> shows what is on.</dd></div>
 		<div class="row"><dt>Fill a login into an app</dt><dd><kbd>Super</kbd>+<kbd>P</kbd> with the Passwords plugin; <a href="/docs/cli/ewe-pass/">ewe-pass</a> is what it runs.</dd></div>
 		<div class="row"><dt>A password or a secret in a script</dt><dd><code>ewe-safe read</code> and <code>ewe-safe run</code> — <a href="/docs/apps/safe/">ewe Safe</a>.</dd></div>
-		<div class="row"><dt>Open a page, a folder or a search in the browser</dt><dd><code>ewe-browser open</code> — <a href="/docs/apps/browser/">ewe Browser</a>; <code>ewe-browser help</code> lists the rest.</dd></div>
+		<div class="row"><dt>Open a page in the browser</dt><dd><code>xdg-open https://…</code> opens it in your default browser — <a href="/docs/apps/browser/">ewe Web</a> unless you picked another in ewe Settings → Default apps.</dd></div>
 	</dl>
 </section>
 

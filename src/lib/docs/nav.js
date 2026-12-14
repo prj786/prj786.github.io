@@ -13,7 +13,7 @@ export const SECTIONS = [
 	{
 		title: 'Apps',
 		items: [
-			{ href: '/docs/apps/browser/', label: 'ewe Browser', blurb: 'The web, your files and your music in one window — with ewe Safe built in.' },
+			{ href: '/docs/apps/browser/', label: 'ewe Web', blurb: 'The browser: Firefox’s engine in an ewe window, with ewe Safe built in.' },
 			{ href: '/docs/apps/files-player-viewer/', label: 'Files, Player, Viewer', blurb: 'Folders, video and music, documents and pictures — ewe’s own apps.' },
 			{ href: '/docs/apps/mobile/', label: 'ewe Mobile', blurb: 'Your phone in one window: messages, notifications, files, its screen and its apps.' },
 			{ href: '/docs/apps/mail/', label: 'ewe Mail', blurb: 'Gmail and any other mailbox in one inbox: read, reply, write, search.' },

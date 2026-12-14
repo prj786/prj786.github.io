@@ -55,16 +55,16 @@
 			<dd>ewe Cast, the headless casting daemon behind the Cast to TV plugin — Miracast and Chromecast, with no foreign window.</dd>
 		</div>
 		<div class="row">
-			<dt><a href="{GITHUB}ewe-browser">ewe-browser</a></dt>
-			<dd>ewe Browser, the desktop's browser: the web, your files, PDFs and your music in one window, themed by ewe.</dd>
+			<dt><a href="{GITHUB}ewe-web">ewe-web</a></dt>
+			<dd>ewe Web, the desktop's browser: Firefox's engine in an ewe window, themed by ewe. The old ewe Browser was removed in ewe 0.57.1.</dd>
 		</div>
 		<div class="row">
 			<dt><a href="{GITHUB}ewe-safe">ewe-safe</a></dt>
-			<dd>ewe Safe, ewe's password manager: the app, the <code>ewe-safe</code> command and the SSH agent. The ewe Safe plugin brings it.</dd>
+			<dd>ewe Safe, ewe's password manager: the app, the <code>ewe-safe</code> command and the SSH agent. On every new install; the ewe Safe plugin puts it in the bar.</dd>
 		</div>
 		<div class="row">
 			<dt><a href="{GITHUB}ewe-mobile">ewe-mobile</a></dt>
-			<dd>ewe Mobile, your phone in one window, over KDE Connect. The Phone plugin opens it.</dd>
+			<dd>ewe Mobile, your phone in one window, over KDE Connect. On every new install; the Phone plugin opens it from the bar.</dd>
 		</div>
 		<div class="row">
 			<dt><a href="{GITHUB}ewe-apps">ewe-apps</a></dt>
@@ -115,7 +115,7 @@
 		<div class="row"><dt>Installing software, or the Plugins page</dt><dd><a href="{GITHUB}komble-arch">komble-arch</a></dd></div>
 		<div class="row"><dt>ewe Sync, or the account</dt><dd><a href="{GITHUB}ewe-sync">ewe-sync</a></dd></div>
 		<div class="row"><dt>ewe Mail, reading, sending, accounts in the window</dt><dd><a href="{GITHUB}ewe-mail">ewe-mail</a></dd></div>
-		<div class="row"><dt>ewe Browser, its home page, files or music</dt><dd><a href="{GITHUB}ewe-browser">ewe-browser</a></dd></div>
+		<div class="row"><dt>ewe Web, its sidebar, home page or downloads</dt><dd><a href="{GITHUB}ewe-web">ewe-web</a></dd></div>
 		<div class="row"><dt>ewe Safe, its window or the command</dt><dd><a href="{GITHUB}ewe-safe">ewe-safe</a></dd></div>
 		<div class="row"><dt>Shaun's answers or its agents</dt><dd><a href="{GITHUB}ewe-companion">ewe-companion</a></dd></div>
 		<div class="row"><dt>Not sure</dt><dd><a href={OS_REPO}>ewe-os</a> — it gets routed.</dd></div>

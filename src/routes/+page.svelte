@@ -16,8 +16,8 @@
 		['keyboard', 'Your keyboard', 'Suggested from your language, with a field to try it. Several? Super+Space switches.'],
 		['globe', 'Your place', 'Timezone detected — two providers have to agree — and how dates and numbers look.'],
 		['hard-drive', 'Which disk', "The whole disk is erased, and you're told so twice."],
-		['circle-user', 'Who you are', 'Name, password, a name for the computer — and your ewe account, if you have one.'],
-		['puzzle', 'Plugins and apps', 'The dock, ewe Safe, Shaun, and apps for day one — nothing ticked, all of it there later.']
+		['circle-user', 'Who you are', 'Name, a password typed twice, a name for the computer — and your ewe account, if you have one.'],
+		['puzzle', 'Plugins and apps', 'ewe’s ten apps come with every install. Then the dock, Shaun and more, and apps for day one — nothing ticked.']
 	];
 
 	// Two accents through the same engine /theming/ runs live, derived at
@@ -107,8 +107,8 @@
 		<h2>It asks six things.</h2>
 		<p>
 			Everything technical is decided by ewe, and shown to you on one summary screen before anything
-			is written. The last questions are which of the seventeen built-in plugins and which apps you
-			want — none is ticked for you.
+			is written. All ten of ewe's own apps come with every install. The last questions are which of
+			the seventeen built-in plugins and which other apps you want — none is ticked for you.
 		</p>
 	</div>
 	<ol class="asks">
@@ -165,9 +165,9 @@
 		</a>
 		<a class="card act tile" href="/docs/apps/browser/">
 			<span class="ico"><Icon name="compass" size={18} /></span>
-			<h3>ewe Browser</h3>
-			<p>The web, your files and your music in one window, with workspaces and your passwords built in.</p>
-			<span class="go">ewe Browser <Icon name="arrow-right" size={14} /></span>
+			<h3>ewe Web</h3>
+			<p>The browser: Firefox's engine in an ewe window, with workspaces, split view and your passwords built in.</p>
+			<span class="go">ewe Web <Icon name="arrow-right" size={14} /></span>
 		</a>
 		<a class="card act tile" href="/docs/apps/safe/">
 			<span class="ico"><Icon name="vault" size={18} /></span>

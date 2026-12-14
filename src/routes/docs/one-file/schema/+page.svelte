@@ -223,7 +223,8 @@ engines = ["pinyin", "mozc"]`}
 		Spelling: <code>spellcheck</code> is the list of dictionaries, such as
 		<code>["en_US", "ka_GE"]</code> — unset means your display language's and US English — and
 		<code>check_spelling</code> turns checking as you type on or off, default true. ewe Settings →
-		Language writes it. A dictionary this computer doesn't have is skipped here.
+		Language writes it. A dictionary this computer doesn't have is skipped here. ewe Web does not
+		follow these keys yet: it checks with every dictionary on the computer.
 	</p>
 	<p class="muted">
 		The display language and the formats of dates and numbers belong to the computer, not to this
@@ -398,8 +399,8 @@ removed = ["ewe.clipboard"]
 <section>
 	<h2><code>[desktop.browser]</code></h2>
 	<p>
-		Only for Helium, the browser ewe shipped before ewe Browser, on machines that still have it:
-		<code>layout</code> chooses its tab layout — vertical or horizontal. ewe Browser has no key here;
+		Only for Helium, a browser ewe shipped long ago, on machines that still have it:
+		<code>layout</code> chooses its tab layout — vertical or horizontal. ewe Web has no key here;
 		it follows <code>[desktop.theme]</code>, the fonts and the motion settings by itself.
 	</p>
 </section>

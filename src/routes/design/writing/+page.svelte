@@ -73,7 +73,7 @@
 		</li>
 		<li>
 			ewe’s own apps are “ewe + Word”: a lowercase ewe, one space, a capital word — ewe Settings, ewe
-			Sync, ewe Browser, ewe Safe, ewe Cast. Commands keep their spelling (<code>ewe-sync</code>), and
+			Sync, ewe Web, ewe Safe, ewe Cast. Commands keep their spelling (<code>ewe-sync</code>), and
 			Komble and Shaun are names of their own.
 		</li>
 		<li>Place names keep their capitals: Places, Overview, Quick settings, Welcome.</li>

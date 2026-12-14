@@ -54,7 +54,7 @@
 	<h2>What layering does</h2>
 	<dl class="rows">
 		<div class="row"><dt>The repository</dt><dd>Adds the <code>[ewe]</code> repository to the target.</dd></div>
-		<div class="row"><dt>The package</dt><dd>Installs <code>ewe</code>, which pulls the desktop and the first-party applications.</dd></div>
+		<div class="row"><dt>The packages</dt><dd>Installs <code>ewe</code>, which pulls the desktop and most of ewe's apps, and <code>ewe-safe</code> and <code>ewe-mobile</code> beside it, in one go — so every new install has all ten of ewe's apps. The <code>ewe</code> package itself does not need those two, so an update never adds them to a machine that left them out.</dd></div>
 		<div class="row"><dt>The greeter</dt><dd>Configures the login stack so the installed machine boots to a graphical greeter.</dd></div>
 		<div class="row"><dt>Every account</dt><dd>Runs the per-user deploy for each human account created during the install. A fresh account gets none of the <a href="/docs/plugins/built-in/">plugins that ship with ewe</a>; the deploy records them as considered.</dd></div>
 		<div class="row"><dt>Updates</dt><dd>Brings the target fully up to date before first boot, so a fresh install owes no updates.</dd></div>

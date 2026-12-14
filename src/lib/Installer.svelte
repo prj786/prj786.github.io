@@ -11,9 +11,10 @@
 		['Language', 'ქართული — Georgian'],
 		['Keyboards', 'English (US), Georgian'],
 		['Time zone', 'Asia/Tbilisi — detected'],
-		['Login', 'you · ewe-laptop'],
+		['Your login', 'you · ewe-laptop'],
+		['ewe’s apps', 'all ten, ewe Safe and ewe Mobile too'],
 		['Plugins', 'Dock · Music · Clipboard & emoji'],
-		['Apps', 'VLC · Spotify (in Komble)']
+		['More apps', 'VLC · Spotify (in Komble)']
 	];
 	const DECIDED = [
 		'btrfs · @ + @home · zstd',
@@ -34,11 +35,12 @@
 					<span class="nm">{s}</span>
 				</div>
 			{/each}
+			<div class="quit"><span class="pip">✕</span><span class="nm">Quit</span></div>
 		</nav>
 
 		<div class="body">
 			<h4>Summary</h4>
-			<p class="sub">Nothing has been written yet.</p>
+			<p class="sub">Read it once. This is the moment before anything is touched.</p>
 
 			<dl class="chose">
 				{#each CHOSE as [k, v]}
@@ -59,7 +61,8 @@
 
 			<div class="foot">
 				<span class="ghost">Back</span>
-				<span class="go">Install</span>
+				<span class="note">Nothing has been changed yet.</span>
+				<span class="go">Erase /dev/nvme0n1 and install ewe</span>
 			</div>
 		</div>
 	</div>
@@ -202,9 +205,26 @@
 		margin-top: auto;
 		padding-top: 1.6cqw;
 		display: flex;
-		justify-content: flex-end;
 		align-items: center;
 		gap: 0.8cqw;
+	}
+	/* Back on the left, the install button on the right: the footer the
+	   installer has had since 0.19, with the button always in sight */
+	.note {
+		margin-left: auto;
+		font-size: 0.72em;
+		color: var(--text-muted);
+	}
+	.quit {
+		margin-top: auto;
+		display: flex;
+		align-items: center;
+		gap: 0.8cqw;
+		font-size: 0.85em;
+		color: var(--text-muted);
+	}
+	.quit .pip {
+		border-color: transparent;
 	}
 	.ghost,
 	.go {

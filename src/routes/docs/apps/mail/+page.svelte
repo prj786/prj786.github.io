@@ -88,7 +88,7 @@
 	<h2>Opens when you click an address</h2>
 	<p>
 		ewe Mail is the default <code>mailto:</code> handler. A link like <code>mailto:you@example.org</code>,
-		in ewe Browser or anywhere else, opens a new message with the address filled in.
+		in ewe Web or anywhere else, opens a new message with the address filled in.
 	</p>
 	<Shot
 		src="/img/mail-compose"
