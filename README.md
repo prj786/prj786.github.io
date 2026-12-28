@@ -45,6 +45,8 @@ src/routes/
                      plugins, the CLI reference, shortcuts, updates, repositories, troubleshooting
   design/            the design system: tokens, color, type, motion, components, writing
   privacy/           privacy policy (Google OAuth verification)
+  map/               the vault (prj786/ewe-map) as a graph: every md file and its links, read from
+                     /ewe-map/static/contentIndex.json. Linked from nowhere on purpose; /maps/ leads here
   sitemap.xml/       generated from the docs nav, so it cannot drift
   philosophy/        308 → /how/   (merged; the URL is kept)
   sync/              308 → /how/
