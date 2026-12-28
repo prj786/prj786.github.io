@@ -9,7 +9,7 @@
 	<title>ewe Mail — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe Mail, ewe's own mail app: Gmail and any other mailbox in one inbox. Read, reply, forward, write with attachments, archive, star and search. New mail while the window is open, five seconds to undo a send, and pictures blocked until you allow them."
+		content="ewe Mail, ewe's own mail app: Gmail and any other mailbox in one inbox. Read, reply, forward, write with bold, links, lists and attachments, archive, star and search. New mail while the window is open, five seconds to undo a send, and pictures blocked until you allow them."
 	/>
 </svelte:head>
 
@@ -51,9 +51,10 @@
 <section>
 	<h2>Read and answer</h2>
 	<dl class="rows">
-		<div class="row"><dt>Conversations</dt><dd>Messages on the same subject are stacked into one conversation. The newest is open and the older ones fold to a single line.</dd></div>
+		<div class="row"><dt>Conversations</dt><dd>Messages on the same subject are stacked into one conversation. Click one to open it: the newest message is open and the older ones fold to a single line.</dd></div>
 		<div class="row"><dt>Reply, reply all, forward</dt><dd>The answer opens under the conversation, with the quoted text in place. Choose which account it is sent from.</dd></div>
-		<div class="row"><dt>Write</dt><dd>A new message with To, Cc and Bcc, attachments (a button, or drop a file on it) and a signature for each account.</dd></div>
+		<div class="row"><dt>Write</dt><dd>A new message with To, Cc and Bcc, attachments (a button, or drop a file on it) and a signature for each account. Open another mail while you write, and the message is kept as a draft.</dd></div>
+		<div class="row"><dt>Formatting</dt><dd>Bold, italic, links, lists and quotes, from the row of buttons above <em>Send</em> or from the keyboard. A formatted message goes out as plain text too, so every mail app can read it; one without formatting is plain text only. From ewe Mail 0.3.</dd></div>
 		<div class="row"><dt>Undo send</dt><dd>A sent message waits five seconds, with an <em>Undo</em> beside it. Only then does it go.</dd></div>
 		<div class="row"><dt>Tidy up</dt><dd>Archive, delete, star, mark as unread, or move to another folder. <em>Undo</em> brings a move or a delete back.</dd></div>
 		<div class="row"><dt>Search</dt><dd>Type in the search field at the top of the list. It looks in the folder you are in, or in every account.</dd></div>
@@ -63,7 +64,7 @@
 		src="/img/mail-reply"
 		w={1280}
 		h={800}
-		alt="ewe Mail with a conversation open and an answer being written under it, the quoted message above the cursor and a Send button below."
+		alt="ewe Mail with a conversation open and an answer being written under it: the quoted message, a row of formatting buttons, and Send."
 		caption="Answering under the conversation. Send is Ctrl+Enter."
 	/>
 </section>
@@ -94,8 +95,8 @@
 		src="/img/mail-compose"
 		w={600}
 		h={800}
-		alt="ewe Mail in a narrow window with a new message open: the From account, the To field, a subject, the text and a signature, with the rail folded to icons."
-		caption="The same app in a narrow window. The rail folds to icons."
+		alt="ewe Mail in a narrow window with a new message open: the From account, the To field, a subject, and a text with bold and italic words, a link, a bulleted and a numbered list. The rail is folded to icons."
+		caption="A formatted message, in a narrow window. The rail folds to icons."
 	/>
 </section>
 
@@ -105,6 +106,7 @@
 		<div class="row"><dt>Write and find</dt><dd><kbd>C</kbd> writes a new message, <kbd>/</kbd> searches.</dd></div>
 		<div class="row"><dt>Move around</dt><dd><kbd>J</kbd> and <kbd>K</kbd> go to the next and the previous conversation, <kbd>Enter</kbd> opens it, <kbd>Esc</kbd> goes back.</dd></div>
 		<div class="row"><dt>Answer</dt><dd><kbd>R</kbd> replies, <kbd>A</kbd> replies to all, <kbd>F</kbd> forwards, <kbd>Ctrl</kbd>+<kbd>Enter</kbd> sends.</dd></div>
+		<div class="row"><dt>Format</dt><dd><kbd>Ctrl</kbd>+<kbd>B</kbd> bold, <kbd>Ctrl</kbd>+<kbd>I</kbd> italic, <kbd>Ctrl</kbd>+<kbd>K</kbd> a link. <kbd>Ctrl</kbd>+<kbd>Shift</kbd> with <kbd>7</kbd>, <kbd>8</kbd> or <kbd>9</kbd> makes a numbered list, a bulleted list or a quote.</dd></div>
 		<div class="row"><dt>Tidy up</dt><dd><kbd>E</kbd> archives, <kbd>#</kbd> or <kbd>Delete</kbd> deletes, <kbd>S</kbd> stars, <kbd>U</kbd> marks as unread.</dd></div>
 	</dl>
 </section>
