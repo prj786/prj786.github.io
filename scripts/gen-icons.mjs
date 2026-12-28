@@ -25,7 +25,8 @@ const NAMES = [
 	'square-round-corner', 'square-terminal', 'sun', 'swatch-book', 'terminal',
 	'triangle-alert', 'type', 'usb', 'wand-sparkles', 'wifi', 'zap',
 	'app-window', 'compass', 'message-circle', 'messages-square', 'minimize-2', 'vault',
-	'trash-2', 'undo-2', 'mouse-pointer-click'
+	'trash-2', 'undo-2', 'mouse-pointer-click',
+	'arrow-left', 'maximize', 'minus', 'plus'
 ];
 
 const version = JSON.parse(
