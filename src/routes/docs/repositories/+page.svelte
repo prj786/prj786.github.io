@@ -72,7 +72,7 @@
 		</div>
 		<div class="row">
 			<dt><a href="{GITHUB}eep">eep</a></dt>
-			<dd>eep, the app manager: one card per app in <code>~/Applications</code>, apps prebuilt from the Nix binary cache.</dd>
+			<dd>eep, the app manager: every app is one card in <code>/Applications</code>, from Arch's repositories, an AppImage or the Nix binary cache.</dd>
 		</div>
 		<div class="row">
 			<dt><a href="{GITHUB}ewe-companion">ewe-companion</a></dt>
