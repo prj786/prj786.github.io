@@ -36,7 +36,7 @@
 		<div class="row"><dt>Workspaces</dt><dd>Separate sets of tabs, each in its own color — work, home, a trip. Their marks sit at the bottom of the sidebar; <strong>+</strong> starts a new one. <kbd>Alt</kbd>+<kbd>1</kbd> to <kbd>9</kbd> switch, and so does a four-finger swipe.</dd></div>
 		<div class="row"><dt>Open something</dt><dd><kbd>Ctrl</kbd>+<kbd>T</kbd> opens a search box over the page, like ewe's launcher. Type an address or a search. Before you type, it shows the sites you visit most. <kbd>Shift</kbd>+<kbd>Enter</kbd> opens your pick beside the page.</dd></div>
 		<div class="row"><dt>Address</dt><dd><kbd>Ctrl</kbd>+<kbd>L</kbd>. The field shows the site's name; click it for the full address.</dd></div>
-		<div class="row"><dt>Home</dt><dd>A search field and up to eight sites you visit most. The <strong>×</strong> on a tile keeps that site off the page.</dd></div>
+		<div class="row"><dt>Home</dt><dd>One field, up to eight sites you visit most, and your last pages as cards. The field searches, opens an address, and finds your open tabs and the pages you know. The <strong>×</strong> on a tile or a card keeps it off the page. Settings → Home chooses what shows.</dd></div>
 		<div class="row"><dt>More room</dt><dd><kbd>Ctrl</kbd>+<kbd>B</kbd> hides the sidebar; touch the left edge of the window to bring it back. <kbd>F11</kbd> gives the page the whole screen.</dd></div>
 		<div class="row"><dt>Back and forward</dt><dd>A two-finger swipe on the touchpad, or the mouse's side buttons.</dd></div>
 	</dl>
@@ -52,9 +52,13 @@
 </section>
 
 <section>
-	<h2>Passwords with ewe Safe</h2>
+	<h2>Signing in with ewe Safe</h2>
 	<dl class="rows">
 		<div class="row"><dt>Sign in</dt><dd>On a site ewe Safe has a login for, its list shows under the username field by itself. Pick one and both fields fill. If ewe Safe is locked, it offers to unlock.</dd></div>
+		<div class="row"><dt>Sign in with Google</dt><dd>Or Apple, Microsoft, GitHub, GitLab, Facebook, X, LinkedIn, Discord, Slack. ewe Web asks to remember which account you used on a site, and offers it there next time.</dd></div>
+		<div class="row"><dt>Passkeys</dt><dd>When a site offers a passkey, ewe Safe can keep it, and then signs you in with it. <em>Another device</em> uses a security key instead.</dd></div>
+		<div class="row"><dt>Codes, cards, addresses</dt><dd>Click the field and pick. A card fills only on a secure page, after ewe Safe asks you.</dd></div>
+		<div class="row"><dt>The key</dt><dd>At the bottom of the sidebar, or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>: this site's logins and a search over all of them. Sign in, or copy a username, a password or a code.</dd></div>
 		<div class="row"><dt>Sign up</dt><dd>A new password field offers <em>Use a strong password</em>, made by ewe Safe.</dd></div>
 		<div class="row"><dt>Save</dt><dd>After you sign in or sign up, ewe Web asks to save the login to ewe Safe: <em>Save</em>, <em>Not now</em> or <em>Never for this site</em>. A changed password offers <em>Update</em>.</dd></div>
 	</dl>

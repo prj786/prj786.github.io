@@ -41,10 +41,11 @@
 	<h2>What it keeps</h2>
 	<dl class="rows">
 		<div class="row"><dt>Logins</dt><dd>Username, password and website — with a strong password made for you, and one-time codes when a site uses them.</dd></div>
-		<div class="row"><dt>Cards and addresses</dt><dd>Kept with the rest. ewe Web does not fill them into shop forms yet.</dd></div>
+		<div class="row"><dt>Sign in with…</dt><dd>A login can go through your Google, Apple, GitHub or another account instead of a password. ewe Safe remembers which one.</dd></div>
+		<div class="row"><dt>Cards and addresses</dt><dd>Kept with the rest. ewe Web fills them into shop forms.</dd></div>
 		<div class="row"><dt>Notes</dt><dd>Any text you want locked away.</dd></div>
 		<div class="row"><dt>SSH keys</dt><dd>Turn the SSH agent on and <code>ssh</code> and <code>git</code> use your keys from ewe Safe.</dd></div>
-		<div class="row"><dt>Passkeys</dt><dd>ewe Safe can keep them. ewe Web does not use them from ewe Safe yet.</dd></div>
+		<div class="row"><dt>Passkeys</dt><dd>ewe Safe keeps them, and ewe Web signs you in with them.</dd></div>
 	</dl>
 </section>
 
@@ -53,7 +54,7 @@
 	<dl class="rows">
 		<div class="row"><dt><kbd>Super</kbd> <kbd>P</kbd></dt><dd>In any app: pick a login and it is typed in for you.</dd></div>
 		<div class="row"><dt><kbd>Super</kbd> <kbd>Shift</kbd> <kbd>P</kbd></dt><dd>Quick Access: search everything, copy a password, a username or a code.</dd></div>
-		<div class="row"><dt>ewe Web</dt><dd>On a site ewe Safe knows, its logins show under the username field. New logins and sign-ups are offered for saving. <a href="/docs/apps/browser/">ewe Web →</a></dd></div>
+		<div class="row"><dt>ewe Web</dt><dd>On a site ewe Safe knows, its logins show under the username field. New logins and sign-ups are offered for saving. The key at the bottom of its sidebar opens ewe Safe's list. <a href="/docs/apps/browser/">ewe Web →</a></dd></div>
 		<div class="row"><dt>Copies</dt><dd>Never kept in the clipboard history, and cleared after 30 seconds.</dd></div>
 	</dl>
 	<p>The two keys come from the ewe Safe and Passwords plugins — see <a href="/docs/plugins/built-in/#safety">the built-in plugins</a>.</p>
