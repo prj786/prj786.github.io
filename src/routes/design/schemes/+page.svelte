@@ -84,7 +84,7 @@
 		['sliders-horizontal', 'ewe Settings, Komble and ewe Sync', 'Each app asks ewe-theme for the live tokens and sets them over its compiled tokens.css.'],
 		['layers', 'Hyprland', 'The active window’s border takes the accent; the others take border-subtle.'],
 		['monitor', 'GTK and Qt apps', 'adw-gtk3 in the scheme’s variant with the accent, and a matching qt6ct and qt5ct palette.'],
-		['palette', 'The icon theme', 'The Reversal variant whose color is nearest the accent’s hue.'],
+		['palette', 'App, folder and file icons', 'Papirus, repainted in the scheme’s own colors; folders take the accent. The bar and the buttons keep their line glyphs.'],
 		['terminal', 'kitty and Zed', 'Their surfaces and accent follow the scheme; kitty’s sixteen colors come straight from the palette.']
 	];
 
