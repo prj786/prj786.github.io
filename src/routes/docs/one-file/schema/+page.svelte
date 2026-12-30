@@ -9,7 +9,7 @@
 		['corner', '"medium"', 'The radii: none, small, medium or large.'],
 		['density', '"comfortable"', 'Control and row heights: compact (24), comfortable (28) or roomy (32).'],
 		['stroke', '"thin"', 'Outlines: none, thin (1px) or thick (2px).'],
-		['bar_opacity', '100', '0–100. Below 100 the bar, dock and lock card go glass and what is behind them is blurred; the Glass preset is 80. It moves only those three: the Overview and desktop widgets keep the Glass material at 80%.'],
+		['bar_opacity', '100', '0–100. Below 100 the bar, the dock, the lock card and every panel, menu and notification go glass and what is behind them is blurred; the Glass preset is 80. Panels never go under 50. Dialogs, Welcome and the Overview stay solid. Before ewe 0.60 only the bar, the dock and the lock card followed it.'],
 		['app_blur', 'false', 'Every window at 85%, blurred behind. Fullscreen windows stay solid. Without it, Glass never blurs behind an app window.'],
 		['window_transparency', 'false', 'Unfocused windows at 97%.'],
 		['tint_borders', 'true', 'Accent-tinted window borders.'],
@@ -90,6 +90,17 @@ base00 = "#282828"
 		<code>increase_contrast</code> (all false), and <code>text_scale</code> — 100, 115 or 130.
 		Each one remaps tokens rather than changing the layout;
 		<a href="/design/accessibility/">what each changes</a> is in the design system.
+	</p>
+</section>
+
+<section>
+	<h2><code>[desktop.cursor]</code></h2>
+	<p>
+		<code>size</code> — 24, 36, 48, 60, 72 or 96, default 24. <code>color</code> — auto, white or
+		black; auto is white with a dark scheme and black with a light one. <code>click_effect</code>
+		(ewe 0.60, default true): the pointer shrinks a little while you press a mouse button. It rests
+		in games, over a fullscreen window and with Reduce motion, and an app that draws its own
+		pointer doesn't show it. Settings → Keyboard and mouse → <em>Cursor</em>.
 	</p>
 </section>
 

@@ -26,7 +26,8 @@
 		<div class="row"><dt>Quick settings</dt><dd><kbd>Super</kbd>+<kbd>N</kbd>. Wi-Fi, Bluetooth, sound, Do not disturb, your calendar, your notifications, the battery, and lock, sign out or shut down. <a href="#quick-settings">More below →</a></dd></div>
 		<div class="row"><dt>Notifications</dt><dd>They pop up in the corner, with buttons and a reply field when the app offers them, and wait in Quick settings until you clear them.</dd></div>
 		<div class="row"><dt>The dock</dt><dd>Optional — it's a plugin. <a href="/docs/plugins/built-in/#dock">Get the dock →</a></dd></div>
-		<div class="row"><dt>App and file icons</dt><dd>They are painted in your color scheme, and folders take your accent. Pick another scheme in Settings and they change with it, in open windows too.</dd></div>
+		<div class="row"><dt>App and file icons</dt><dd>They are painted in your color scheme, and folders take your accent. Pick another scheme in Settings and they change with it, in open windows too. In the dock, something in the icon moves when you point at it: a letter comes out of its envelope, the sheep tilts its head.</dd></div>
+		<div class="row"><dt>The pointer</dt><dd>It shrinks a little while you press a button, so a click feels like one. Settings → Keyboard and mouse → <em>Click effect</em> turns it off; its size and color are there too.</dd></div>
 	</dl>
 </section>
 

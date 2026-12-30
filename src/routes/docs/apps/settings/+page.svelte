@@ -22,7 +22,7 @@
 <section>
 	<h2>What's in it</h2>
 	<dl class="rows">
-		<div class="row"><dt>Appearance</dt><dd>Light or dark, your accent color, color schemes, the glass of the bar. <a href="/theming/">Theming →</a></dd></div>
+		<div class="row"><dt>Appearance</dt><dd>Light or dark, your accent color, color schemes, and Glass: how see-through the desktop is. <a href="/theming/">Theming →</a></dd></div>
 		<div class="row"><dt>Wallpaper</dt><dd>Your picture — and its colors for the whole desktop, if you like.</dd></div>
 		<div class="row"><dt>Accessibility</dt><dd>Bigger text, more contrast, less transparency, less motion.</dd></div>
 		<div class="row"><dt>Animations</dt><dd>How fast things move, from snappy to off.</dd></div>
@@ -30,7 +30,7 @@
 		<div class="row"><dt>Window rules</dt><dd>Always open an app on a chosen workspace, or make it float.</dd></div>
 		<div class="row"><dt>Displays</dt><dd>Resolution, scale, where each display sits — and, with two or more, separate or shared workspaces.</dd></div>
 		<div class="row"><dt>Networking · Bluetooth</dt><dd>Wi-Fi, wired and saved networks; pair and connect devices.</dd></div>
-		<div class="row"><dt>Keyboard and mouse</dt><dd>Layouts, typing in other languages, the mouse and the touchpad. <a href="#languages">Languages →</a></dd></div>
+		<div class="row"><dt>Keyboard and mouse</dt><dd>Layouts, typing in other languages, the mouse, the touchpad, and the pointer: its size, its color and the click effect. <a href="#languages">Languages →</a></dd></div>
 		<div class="row"><dt>Screensaver · Power</dt><dd>When the screen locks; the lid, the battery, the power profile.</dd></div>
 		<div class="row"><dt>Default apps · Startup</dt><dd>Which app opens what; what opens when you sign in.</dd></div>
 		<div class="row"><dt>Shortcuts</dt><dd>Every key, listed. <a href="/docs/shortcuts/">The keymap →</a></dd></div>
