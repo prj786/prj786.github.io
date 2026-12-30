@@ -100,10 +100,10 @@ by_token = dict((t, p) for p, t in re.findall(
 def camel(name):
     return re.sub(r"-([a-z0-9])", lambda m: m.group(1).upper(), name)
 def qml_name(tok):
-    if tok in by_token:
-        return by_token[tok]
+    # the role's own name first: since ewe 0.60 surfaceRaised is computed (Glass)
+    # and solidRaised is the property that reads the token
     c = camel(tok)
-    return c if c in props else None
+    return c if c in props else by_token.get(tok)
 
 # ── the values, as CSS reads them ──
 cv_d, cv_l = dark["css_vars"], light["css_vars"]

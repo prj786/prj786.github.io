@@ -119,10 +119,10 @@ ewe-theme scheme show                           # the roles, and what was adjust
 		remaps of the same tokens: <code>corner</code>, <code>density</code> and <code>stroke</code> in
 		<code>[desktop.theme]</code>, and <code>reduce_motion</code>,
 		<code>reduce_transparency</code>, <code>increase_contrast</code> and <code>text_scale</code> in
-		<code>[desktop.accessibility]</code>. Bar opacity below 100 switches the bar, the dock and the
-		lock card to the glass roles and turns the compositor's blur on for them — and only for them:
-		the Glass material the Overview and desktop widgets use stays at 80%, and app windows are not
-		blurred unless App blur is on too. <code>[desktop.bar]
+		<code>[desktop.accessibility]</code>. Bar opacity below 100 makes the bar, the
+		dock, the lock card and every panel translucent and turns the compositor's blur on behind them.
+		Panels never go under 50%, dialogs and the Overview stay solid, and app windows are not blurred
+		unless App blur is on too. <code>[desktop.bar]
 		icon_size</code> (small, normal, large) sets the bar’s modules and glyphs, and the bar’s height
 		follows: 36, 40 or 48px.
 	</p>

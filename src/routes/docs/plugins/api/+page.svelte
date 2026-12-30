@@ -9,7 +9,7 @@
 		['Borders & focus', 'borderSubtle, borderStrong, focusRing; borderWidth1, borderWidth2, focusWidth, fieldBorderWidth'],
 		['Accent', 'accent, accentHover, accentPressed, accentSubtle, accentText, onAccent; the ewellow50 … ewellow950 ramp'],
 		['Status', 'success, warning, danger, info — and successSubtle, warningSubtle, dangerSubtle, infoSubtle; onStatus'],
-		['Glass & depth', 'glassBase, glassRaised, glassBorder, glassHover, glassPressed, glassAccent; scrim, shadowSm, shadowFloat'],
+		['Glass & depth', 'glassBase, glassRaised, glassBorder, glassHover, glassPressed, glassAccent; panelAlpha, solidRaised, solidOverlay, solidSunken (ewe 0.60); scrim, shadowSm, shadowFloat'],
 		['The bar & dock', 'barGround, barOutline, barHoverFill, barPressedFill, barAccentText, barTextMuted; barModule, barIcon, barHeight; dockGround, dockOutline'],
 		['Space & radii', 'spaceXxs, spaceXs, spaceS, spaceMd, spaceLg, spaceXl; radiusSlight, radiusSecondary, radiusPrimary, radiusRounded, radiusFull'],
 		['Sizes', 'controlSm … control2xl, iconXs … icon4xl, panelSm, panelMd, panelLg, windowGap'],
@@ -236,6 +236,12 @@ Text { text: Theme.icBell; font.family: Theme.fontIcons; font.pixelSize: Theme.b
 	<p>
 		In the bar, use the <code>bar*</code> roles rather than the surface roles. They already follow
 		Glass, so a widget never has to ask whether Glass is on.
+	</p>
+	<p>
+		Since ewe 0.60 the <code>surface*</code> roles follow Glass too, and the shell blurs what is
+		behind every panel. Paint yours in <code>surfaceRaised</code> and add no opacity or blur rule of
+		your own. Where a fill has to hide what is behind it, use <code>solidRaised</code>,
+		<code>solidOverlay</code> or <code>solidSunken</code>.
 	</p>
 </section>
 

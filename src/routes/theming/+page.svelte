@@ -323,13 +323,13 @@
 		<p class="eyebrow">Glass</p>
 		<h2>Translucent, but still readable.</h2>
 		<p>
-			The bar opacity setting makes the bar, the dock and the lock-screen card translucent and
-			blurs what is behind them — those three only; the Overview and desktop widgets keep the Glass
-			material at 80% whatever it says. The Glass preset is 80% — the lowest value where text still
-			holds 4.5:1 over any wallpaper, in both schemes. Only fills turn translucent: text, glyphs,
-			badges and accent fills stay solid, and panels, menus and dialogs never go glass at all. App
+			One slider makes the whole desktop translucent and blurs what is behind it: the bar, the
+			dock, Quick settings, menus, notifications, plugin panels and Shaun. The Glass preset is
+			80% — the lowest value where text still holds 4.5:1 over any wallpaper, in both schemes. Go
+			lower and panels stop at 50%, so you can still read them. Only fills turn translucent: text,
+			glyphs, badges and accent fills stay solid, and so do dialogs, Welcome and the Overview. App
 			windows are blurred only when you turn on App blur as well. In Settings it is all under
-			Appearance → Glass and transparency.
+			Appearance → Glass.
 		</p>
 		<Command value="ewe-conf set desktop.theme.bar_opacity 80" />
 	</section>
