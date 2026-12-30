@@ -3,6 +3,7 @@
 	import { page } from '$app/stores';
 	import { NAV, OS_REPO, ISSUES } from '$lib/nav.js';
 	import Icon from '$lib/Icon.svelte';
+	import Logo from '$lib/Logo.svelte';
 	import ThemeToggle from '$lib/ThemeToggle.svelte';
 
 	let { children } = $props();
@@ -16,7 +17,7 @@
 <header>
 	<div class="bar">
 		<a class="mark" href="/">
-			<img class="logo-on-dark" src="/ewe-logo.png" alt="" width="26" height="26" /><img class="logo-on-light" src="/ewe-logo-light.png" alt="" width="26" height="26" />
+			<Logo size={28} />
 			<span>ewe</span>
 		</a>
 
@@ -44,7 +45,7 @@
 	<div class="wrap wide foot">
 		<div class="brand">
 			<a class="mark" href="/">
-				<img class="logo-on-dark" src="/ewe-logo.png" alt="" width="26" height="26" /><img class="logo-on-light" src="/ewe-logo-light.png" alt="" width="26" height="26" />
+				<Logo size={28} />
 				<span>ewe</span>
 			</a>
 			<p>A complete, Arch-based operating system — decided, so you don't have to.</p>
@@ -129,10 +130,6 @@
 		line-height: var(--line-height-lg);
 		font-weight: var(--font-weight-semibold);
 		flex: none;
-	}
-	.mark img {
-		width: var(--icon-xl);
-		height: var(--icon-xl);
 	}
 
 	.links {

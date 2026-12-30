@@ -21,12 +21,12 @@
 <section>
 	<h2>Around the screen</h2>
 	<dl class="rows">
-		<div class="row"><dt>The bar</dt><dd>Along the top: your workspaces, the window you're in, the clock, and the status of Wi-Fi, sound and battery. Click the status for Quick settings. Too many icons? ewe Settings → Layout → <strong>Fold the extras</strong> tucks the tray and the plugin buttons behind an arrow — click it to show them. Prefer one bar? Layout → Top bar → <strong>Bar and dock: Merged</strong> puts the bar at the bottom, full width, like the Windows taskbar, with the dock's apps and workspaces on its left.</dd></div>
+		<div class="row"><dt>The bar</dt><dd>Along the top: your workspaces, the window you're in, the clock, and the status of Wi-Fi, sound and battery. Click the status for Quick settings. Too many icons? Settings → Layout → <strong>Fold the extras</strong> tucks the tray and the plugin buttons behind an arrow — click it to show them. Prefer one bar? Layout → Top bar → <strong>Bar and dock: Merged</strong> puts the bar at the bottom, full width, like the Windows taskbar, with the dock's apps and workspaces on its left.</dd></div>
 		<div class="row"><dt>The launcher</dt><dd><kbd>Super</kbd>+<kbd>D</kbd>. Type to find an app, a file or a folder. Press the key again to close it.</dd></div>
 		<div class="row"><dt>Quick settings</dt><dd><kbd>Super</kbd>+<kbd>N</kbd>. Wi-Fi, Bluetooth, sound, Do not disturb, your calendar, your notifications, the battery, and lock, sign out or shut down. <a href="#quick-settings">More below →</a></dd></div>
 		<div class="row"><dt>Notifications</dt><dd>They pop up in the corner, with buttons and a reply field when the app offers them, and wait in Quick settings until you clear them.</dd></div>
 		<div class="row"><dt>The dock</dt><dd>Optional — it's a plugin. <a href="/docs/plugins/built-in/#dock">Get the dock →</a></dd></div>
-		<div class="row"><dt>App and file icons</dt><dd>They are painted in your color scheme, and folders take your accent. Pick another scheme in ewe Settings and they change with it, in open windows too.</dd></div>
+		<div class="row"><dt>App and file icons</dt><dd>They are painted in your color scheme, and folders take your accent. Pick another scheme in Settings and they change with it, in open windows too.</dd></div>
 	</dl>
 </section>
 
@@ -37,7 +37,7 @@
 		bottom:
 	</p>
 	<dl class="rows">
-		<div class="row"><dt>The top</dt><dd>You and today's date — click your name to open ewe Sync. Then ewe Settings, Lock and Power. (Screenshots: the camera in the bar, or the <kbd>Print</kbd> key.)</dd></div>
+		<div class="row"><dt>The top</dt><dd>You and today's date — click your name to open Sync. Then Settings, Lock and Power. (Screenshots: the camera in the bar, or the <kbd>Print</kbd> key.)</dd></div>
 		<div class="row"><dt>Tiles</dt><dd>Wi-Fi, Bluetooth, Do not disturb, Sharing, and the tiles your plugins add. Click a tile to turn it on or off. If it has an arrow, the arrow opens its page.</dd></div>
 		<div class="row"><dt>Shortcuts</dt><dd>A row of small tiles under them: Calendar, and pages your plugins bring that have no tile of their own — your phone, Mail. Click one to open it.</dd></div>
 		<div class="row"><dt>Sound and brightness</dt><dd>Two sliders. The arrow beside the volume picks where the sound plays.</dd></div>
@@ -77,7 +77,7 @@
 	</p>
 	<p>
 		With more than one display, each display has its own workspaces, like on a Mac, and the keys act
-		on the display you're using. Prefer one set for all displays? ewe Settings → Displays → Workspaces →
+		on the display you're using. Prefer one set for all displays? Settings → Displays → Workspaces →
 		<strong>Shared</strong>.
 	</p>
 </section>
@@ -95,17 +95,17 @@
 	<h2>Your languages</h2>
 	<p>
 		With more than one keyboard layout, <kbd>Super</kbd>+<kbd>Space</kbd> switches between them. To type Chinese, Japanese, Korean,
-		Hindi and other scripts, add the language in ewe Settings → Keyboard and mouse →
+		Hindi and other scripts, add the language in Settings → Keyboard and mouse →
 		<strong>Typing in other languages</strong>; then <kbd>Ctrl</kbd>+<kbd>Space</kbd> switches to it and
 		back, and the bar shows its mark. Spell checking, the display language and how dates and numbers
-		are written are in ewe Settings too. <a href="/docs/apps/settings/#languages">Languages →</a>
+		are written are in Settings too. <a href="/docs/apps/settings/#languages">Languages →</a>
 	</p>
 </section>
 
 <section>
 	<h2>Light, dark and your colors</h2>
 	<p>
-		ewe is dark by default and has a light mode. ewe Settings → Appearance switches between them, picks
+		ewe is dark by default and has a light mode. Settings → Appearance switches between them, picks
 		your accent color, or takes the colors from your wallpaper. The bar, your apps and the window
 		borders all change at once. <a href="/theming/">How theming works →</a>
 	</p>
@@ -116,7 +116,7 @@
 	<p>
 		The screen locks after five minutes on its own, or at once from Quick settings. On battery, the
 		computer sleeps after fifteen minutes, and when the battery is almost empty it sleeps to keep your
-		work safe. In ewe Settings, Screensaver sets when it locks and Power has the lid and the
+		work safe. In Settings, Screensaver sets when it locks and Power has the lid and the
 		battery.
 	</p>
 	<Callout>

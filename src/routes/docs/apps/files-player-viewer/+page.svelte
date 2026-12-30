@@ -4,10 +4,10 @@
 </script>
 
 <svelte:head>
-	<title>ewe Files, ewe Player, ewe Viewer — ewe docs</title>
+	<title>Files, Player, Viewer — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe's own apps for folders, video and music, documents and pictures: ewe Files, ewe Player and ewe Viewer, in ewe's own look, following your theme. Video links from YouTube and other sites, subtitles in any language, iPhone photos."
+		content="ewe's own apps for folders, video and music, documents and pictures: Files, Player and Viewer, in ewe's own look, following your theme. Video links from YouTube and other sites, subtitles in any language, iPhone photos."
 	/>
 </svelte:head>
 
@@ -20,24 +20,24 @@
 </p>
 
 <section>
-	<h2>ewe Files</h2>
+	<h2>Files</h2>
 	<dl class="rows">
 		<div class="row"><dt>Tabs and split view</dt><dd>Ctrl+T opens a tab, F3 shows two folders side by side, Ctrl+N a new window.</dd></div>
 		<div class="row"><dt>Copy and move</dt><dd>Big copies show their progress, speed and time left; pause or cancel them. When a name is taken, you choose: replace, skip or keep both. Ctrl+Z undoes a move, a rename or Move to Trash.</dd></div>
 		<div class="row"><dt>Trash</dt><dd>Restore what you deleted, delete it for good, or empty the Trash.</dd></div>
-		<div class="row"><dt>Drives and phones</dt><dd>USB drives and SD cards show up in the sidebar; eject them from there. A paired phone is a row under <em>Devices</em> too: press <em>Connect</em> while it is in reach, browse its storage, eject it when you are done. <a href="/docs/apps/mobile/">ewe Mobile →</a> <em>Connect to server…</em> opens SMB, SFTP, FTP and WebDAV shares.</dd></div>
+		<div class="row"><dt>Drives and phones</dt><dd>USB drives and SD cards show up in the sidebar; eject them from there. A paired phone is a row under <em>Devices</em> too: press <em>Connect</em> while it is in reach, browse its storage, eject it when you are done. <a href="/docs/apps/mobile/">Mobile →</a> <em>Connect to server…</em> opens SMB, SFTP, FTP and WebDAV shares.</dd></div>
 		<div class="row"><dt>Archives</dt><dd>Open a zip, tar or RAR to see what's inside, extract it here or somewhere else, or compress a selection to zip, tar.gz, tar.zst or 7z.</dd></div>
 		<div class="row"><dt>Find and preview</dt><dd>Search inside the folder as you type, or everywhere. Space shows a quick look; F9 keeps a preview pane open. Text files read right in any language, whatever their encoding, and iPhone photos (HEIC) get thumbnails.</dd></div>
 		<div class="row"><dt>Open with</dt><dd>Pick another app for a file, and make it the default for that kind of file.</dd></div>
-		<div class="row"><dt>Your account</dt><dd>Synced folders carry their sync state; <em>Keep in your account…</em> adds a folder to ewe Sync.</dd></div>
+		<div class="row"><dt>Your account</dt><dd>Synced folders carry their sync state; <em>Keep in your account…</em> adds a folder to Sync.</dd></div>
 	</dl>
 </section>
 
 <section>
-	<h2>ewe Player</h2>
+	<h2>Player</h2>
 	<dl class="rows">
 		<div class="row"><dt>Video</dt><dd>Nearly every format plays, with hardware decoding on Intel and AMD. Subtitles from the file or next to it, other audio tracks, speed, a small player that stays on top, and it remembers where you stopped.</dd></div>
-		<div class="row"><dt>Links</dt><dd>Videos from YouTube, Twitch and many other sites play too. <kbd>Ctrl</kbd>+<kbd>L</kbd> (<em>Open URL…</em>) takes a link. If a site can't be played here, ewe Player says why and offers <em>Open in ewe Web</em>.</dd></div>
+		<div class="row"><dt>Links</dt><dd>Videos from YouTube, Twitch and many other sites play too. <kbd>Ctrl</kbd>+<kbd>L</kbd> (<em>Open URL…</em>) takes a link. If a site can't be played here, Player says why and offers <em>Open in Web</em>.</dd></div>
 		<div class="row"><dt>Languages</dt><dd>Audio and subtitle tracks are named in their own language — English, Русский, ქართული. A file with several tracks starts in your display language, or in the <em>Preferred language</em> you pick in either menu. Subtitles in any language read right; if one still looks garbled, <em>Subtitle encoding</em> picks another.</dd></div>
 		<div class="row"><dt>Music</dt><dd>Your Music folder as albums, artists and songs, with search, a queue, shuffle, repeat and playlists.</dd></div>
 		<div class="row"><dt>Media keys</dt><dd>The keyboard's play and skip keys and the dock's now-playing control it.</dd></div>
@@ -46,7 +46,7 @@
 </section>
 
 <section>
-	<h2>ewe Viewer</h2>
+	<h2>Viewer</h2>
 	<dl class="rows">
 		<div class="row"><dt>PDFs</dt><dd>Page thumbnails, the table of contents, find, forms you can fill in and save, presentation mode, printing, and a dark page mode. It remembers your page.</dd></div>
 		<div class="row"><dt>Books and comics</dt><dd>EPUB books with font size and page colours; CBZ and CBR comics, one page or two.</dd></div>

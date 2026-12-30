@@ -17,7 +17,7 @@
 	<title>Features — ewe</title>
 	<meta
 		name="description"
-		content="Everything ewe OS does, in short: the installer, the desktop, ewe Web, ewe Safe, ewe Mail, Shaun, Komble, ewe Settings, ewe Sync, seventeen plugins you choose, theming, your Nextcloud account and the quiet system parts."
+		content="Everything ewe OS does, in short: the installer, the desktop, Web, Safe, Mail, Shaun, Komble, Settings, Sync, seventeen plugins you choose, theming, your Nextcloud account and the quiet system parts."
 	/>
 </svelte:head>
 
@@ -92,20 +92,20 @@
 		<p class="eyebrow">Apps</p>
 		<h2>Made by ewe, where it matters.</h2>
 		<p>
-			Every new install has them all, with ewe Files, ewe Player and ewe Viewer — except Shaun, which
+			Every new install has them all, with Files, Player and Viewer — except Shaun, which
 			comes with its plugin.
 		</p>
 		<dl class="rows">
 			<div class="row">
-				<dt><Icon name="compass" size={16} />ewe Web</dt>
-				<dd>The browser: Firefox's engine in an ewe window. Tabs in a sidebar, workspaces, split view, and ewe Safe built in. <a href="/docs/apps/browser/">More →</a></dd>
+				<dt><Icon name="compass" size={16} />Web</dt>
+				<dd>The browser: Firefox's engine in an ewe window. Tabs in a sidebar, workspaces, split view, and Safe built in. <a href="/docs/apps/browser/">More →</a></dd>
 			</div>
 			<div class="row">
-				<dt><Icon name="vault" size={16} />ewe Safe</dt>
+				<dt><Icon name="vault" size={16} />Safe</dt>
 				<dd>Your own password manager: logins, cards, passkeys and SSH keys, encrypted, synced through your Nextcloud. <a href="/docs/apps/safe/">More →</a></dd>
 			</div>
 			<div class="row">
-				<dt><Icon name="smartphone" size={16} />ewe Mobile</dt>
+				<dt><Icon name="smartphone" size={16} />Mobile</dt>
 				<dd>Your phone in one window: messages, notifications, files, its screen and its apps, over KDE Connect. <a href="/docs/apps/mobile/">More →</a></dd>
 			</div>
 			<div class="row">
@@ -113,7 +113,7 @@
 				<dd>A companion in a notch under the bar: your AI agents at a glance, quick switches, and a chat. <a href="/docs/apps/shaun/">More →</a></dd>
 			</div>
 			<div class="row">
-				<dt><Icon name="mail" size={16} />ewe Mail</dt>
+				<dt><Icon name="mail" size={16} />Mail</dt>
 				<dd>Gmail and any other mailbox in one inbox: read, reply, write, search. <a href="/docs/apps/mail/">More →</a></dd>
 			</div>
 			<div class="row">
@@ -121,11 +121,11 @@
 				<dd>Apps from the Arch repos, the AUR and AppImages, updates in one click, and every plugin. <a href="/docs/apps/komble/">More →</a></dd>
 			</div>
 			<div class="row">
-				<dt><Icon name="settings-2" size={16} />ewe Settings</dt>
+				<dt><Icon name="settings-2" size={16} />Settings</dt>
 				<dd>The whole machine in one window. <a href="/docs/apps/settings/">More →</a></dd>
 			</div>
 			<div class="row">
-				<dt><Icon name="folder-sync" size={16} />ewe Sync</dt>
+				<dt><Icon name="folder-sync" size={16} />Sync</dt>
 				<dd>Your account, your computers and your synced folders. <a href="/docs/account/nextcloud/">More →</a></dd>
 			</div>
 		</dl>
@@ -176,7 +176,7 @@
 		<p class="eyebrow">Your account</p>
 		<h2>Your Nextcloud, not ours.</h2>
 		<p>
-			Sign in to <strong>any Nextcloud</strong> and your settings, calendar and files follow you. ewe Safe
+			Sign in to <strong>any Nextcloud</strong> and your settings, calendar and files follow you. Safe
 			can keep your passwords there too. You sign in on your own server's page; ewe never sees
 			your password.
 		</p>
@@ -191,7 +191,7 @@
 		<dl class="rows">
 			<div class="row">
 				<dt><Icon name="zap" size={16} />Silent boot</dt>
-				<dd>A splash from power-on straight to the login screen.</dd>
+				<dd>The logo builds itself, over and over, from power-on to the login screen.</dd>
 			</div>
 			<div class="row">
 				<dt><Icon name="shield-check" size={16} />Survives a crash</dt>

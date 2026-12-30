@@ -4,15 +4,15 @@
 </script>
 
 <svelte:head>
-	<title>ewe Settings — ewe docs</title>
+	<title>Settings — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe Settings: appearance, displays, networks, Bluetooth, keyboard and mouse, typing in other languages, spell checking, power, default apps and the rest of the machine in one window — every change saved to your one settings file."
+		content="Settings: appearance, displays, networks, Bluetooth, keyboard and mouse, typing in other languages, spell checking, power, default apps and the rest of the machine in one window — every change saved to your one settings file."
 	/>
 </svelte:head>
 
 <p class="eyebrow">Apps</p>
-<h1>ewe Settings.</h1>
+<h1>Settings.</h1>
 <p class="lede">
 	One window for the whole machine. <kbd>Super</kbd>+<kbd>,</kbd> opens it. Every change applies at
 	once and is saved to <a href="/docs/one-file/">one settings file</a> — so it can follow you to your
@@ -45,7 +45,7 @@
 	<dl class="rows">
 		<div class="row"><dt>Typing in other languages</dt><dd>Keyboard and mouse → <em>Typing in other languages</em> → <em>Add a language</em>: Chinese, Japanese, Korean, Vietnamese, Hindi and other Indian scripts, Thai and more. The first one downloads what it needs, behind one password prompt. <kbd>Ctrl</kbd>+<kbd>Space</kbd> switches between your keyboard and the language; <kbd>Super</kbd>+<kbd>Space</kbd> still changes the keyboard layout. While a language is on, the bar shows its mark — 拼, あ, 한. Older apps follow after you sign out once. Online suggestions for Chinese stay off.</dd></div>
 		<div class="row"><dt>Display language</dt><dd>Language → <em>Display language</em>: the language of menus and dates in your apps. Apps that are open switch after you sign out and back in.</dd></div>
-		<div class="row"><dt>Spell checking</dt><dd>Language → <em>Spell checking</em>. US English comes with ewe; <em>Add a language…</em> downloads another dictionary, or opens Komble when only the AUR has it (Georgian, for one). ewe Web, LibreOffice, Firefox and other apps check with the dictionaries installed here.</dd></div>
+		<div class="row"><dt>Spell checking</dt><dd>Language → <em>Spell checking</em>. US English comes with ewe; <em>Add a language…</em> downloads another dictionary, or opens Komble when only the AUR has it (Georgian, for one). Web, LibreOffice, Firefox and other apps check with the dictionaries installed here.</dd></div>
 		<div class="row"><dt>Also for your apps</dt><dd>Language packs for Firefox, Thunderbird and LibreOffice in your display language — offered only for the ones you have.</dd></div>
 		<div class="row"><dt>Formats</dt><dd>Time and place → <em>Formats</em>: how dates, times, numbers, money, measurements and paper are written, apart from the language — an English desktop with a 24-hour clock and weeks from Monday, say. Applies after you sign out.</dd></div>
 	</dl>
@@ -54,7 +54,7 @@
 <section>
 	<h2>Where the rest lives</h2>
 	<dl class="rows">
-		<div class="row"><dt>Your account and sync</dt><dd>The ewe Sync app — open it from the launcher, or click your name in Quick settings. <a href="/docs/account/nextcloud/">Your account →</a></dd></div>
+		<div class="row"><dt>Your account and sync</dt><dd>The Sync app — open it from the launcher, or click your name in Quick settings. <a href="/docs/account/nextcloud/">Your account →</a></dd></div>
 		<div class="row"><dt>Plugins</dt><dd>Komble → Plugins — click one for its options. <a href="/docs/plugins/">Plugins →</a></dd></div>
 		<div class="row"><dt>Quick changes</dt><dd>Wi-Fi, sound and Do not disturb are one click away in Quick settings, <kbd>Super</kbd>+<kbd>N</kbd>.</dd></div>
 	</dl>

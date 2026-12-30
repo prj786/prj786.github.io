@@ -50,7 +50,7 @@
 		</div>
 		<div class="row">
 			<dt>Asked for a keyring password at every start</dt>
-			<dd>With ewe Safe: ewe Safe → Settings → Keyring → <em>Fix the keyring password prompt</em>. Without it: <code>ewe-auth keyring-reset</code>, then log in again.</dd>
+			<dd>With Safe: Safe → Settings → Keyring → <em>Fix the keyring password prompt</em>. Without it: <code>ewe-auth keyring-reset</code>, then log in again.</dd>
 		</div>
 		<div class="row">
 			<dt>Sync won't upload</dt>
@@ -58,11 +58,11 @@
 		</div>
 		<div class="row">
 			<dt>A setting won't stick</dt>
-			<dd>Change it in ewe Settings or with <code>ewe-conf set</code>, never in a generated file. <a href="/docs/one-file/editing/">More →</a></dd>
+			<dd>Change it in Settings or with <code>ewe-conf set</code>, never in a generated file. <a href="/docs/one-file/editing/">More →</a></dd>
 		</div>
 		<div class="row">
 			<dt>A video link won't play</dt>
-			<dd>ewe Player says why. A site it can't stream offers <em>Open in ewe Web</em> instead; sites that need a login or protect their videos only play in the browser.</dd>
+			<dd>Player says why. A site it can't stream offers <em>Open in Web</em> instead; sites that need a login or protect their videos only play in the browser.</dd>
 		</div>
 		<div class="row">
 			<dt>Stremio doesn't play</dt>
@@ -74,11 +74,11 @@
 		</div>
 		<div class="row">
 			<dt>The mail count is empty</dt>
-			<dd>Open ewe Mail, which the count comes from, and look at the banner over the account. Or run <code>ewe-mail status</code>. An <code>auth-failed</code> usually means your provider wants an app password.</dd>
+			<dd>Open Mail, which the count comes from, and look at the banner over the account. Or run <code>ewe-mail status</code>. An <code>auth-failed</code> usually means your provider wants an app password.</dd>
 		</div>
 		<div class="row">
 			<dt>Gmail will not send, or says it is read-only</dt>
-			<dd>You connected Google before ewe 0.51. Open ewe Sync, choose <em>Google</em>, then <em>Disconnect</em> and <em>Connect</em> once. <a href="/docs/account/google/">More →</a></dd>
+			<dd>You connected Google before ewe 0.51. Open Sync, choose <em>Google</em>, then <em>Disconnect</em> and <em>Connect</em> once. <a href="/docs/account/google/">More →</a></dd>
 		</div>
 	</dl>
 	<Code

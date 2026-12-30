@@ -72,9 +72,10 @@
 			not “Reduce Transparency”.
 		</li>
 		<li>
-			ewe’s own apps are “ewe + Word”: a lowercase ewe, one space, a capital word — ewe Settings, ewe
-			Sync, ewe Web, ewe Safe, ewe Cast. Commands keep their spelling (<code>ewe-sync</code>), and
-			Komble and Shaun are names of their own.
+			ewe’s own apps go by one plain word with a capital: Settings, Sync, Files, Web, Safe, Mail.
+			Komble and Shaun are names of their own. “ewe” is the system, not part of an app’s name.
+			Where the word alone could be misread, say what it is: “the Files app”, “Safe, the password
+			manager”. Commands keep their spelling (<code>ewe-sync</code>).
 		</li>
 		<li>Place names keep their capitals: Places, Overview, Quick settings, Welcome.</li>
 		<li>

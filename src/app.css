@@ -505,18 +505,24 @@ a.card:active,
 	color-scheme: dark;
 }
 
-/* The mark has two inks (design/system/assets/Logos): white on dark grounds,
- * dark on light ones. The page shows whichever fits the scheme it wears;
- * anything inside an Ewe Dark island keeps the white one. */
-.logo-on-light { display: none; }
-:root[data-theme="light"] .logo-on-dark { display: none; }
-:root[data-theme="light"] .logo-on-light { display: inline; }
-@media (prefers-color-scheme: light) {
-	:root:not([data-theme="dark"]) .logo-on-dark { display: none; }
-	:root:not([data-theme="dark"]) .logo-on-light { display: inline; }
+/* ewe's logo (Logo.svelte, Intro.svelte): the head wears the accent — on a light
+ * page its darker step, because plain gold is too pale there. The front page's
+ * accent dots set --head-dark and --head-light on what they recolor. */
+:root,
+[data-scheme='ewe-dark'],
+.recolor {
+	--logo-head: var(--head-dark, var(--accent));
 }
-:root [data-scheme="ewe-dark"] .logo-on-dark { display: inline; }
-:root [data-scheme="ewe-dark"] .logo-on-light { display: none; }
+:root[data-theme='light'],
+:root[data-theme='light'] .recolor {
+	--logo-head: var(--head-light, var(--accent-pressed));
+}
+@media (prefers-color-scheme: light) {
+	:root:not([data-theme='dark']),
+	:root:not([data-theme='dark']) .recolor {
+		--logo-head: var(--head-light, var(--accent-pressed));
+	}
+}
 
 /* Phones: the header's nav sits on its own row (+layout.svelte). */
 @media (max-width: 600px) {

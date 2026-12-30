@@ -1,8 +1,9 @@
 <script>
 	import Icon from '$lib/Icon.svelte';
-	import Shot from '$lib/Shot.svelte';
+	import Intro from '$lib/Intro.svelte';
+	import Logo from '$lib/Logo.svelte';
 	import { VERSION, ISO_SIZE } from '$lib/release.js';
-	import { accentRamp, RAMP_STEPS, EWELLOW } from '$lib/theme-engine.js';
+	import { accentRamp, RAMP_STEPS, EWELLOW, ACCENT_PRESETS, ACCENT_STEP } from '$lib/theme-engine.js';
 
 	// the parts ewe is assembled from — named, not hidden
 	const STACK = [
@@ -26,6 +27,42 @@
 		[EWELLOW, 'ewe ships with'],
 		['#ff9f0a', 'of the orange preset']
 	].map(([hex, who]) => ({ who, ramp: accentRamp(hex) }));
+
+	// The logo's parts and what each one says about ewe. The last one is what the
+	// construction drawing shows and the logo does not: the lines underneath.
+	const IDEAS = [
+		{
+			part: 'windows',
+			title: 'The windows are your desktop',
+			body: 'Open one and the others move over to make room, so nothing hides behind anything and there is nothing to arrange. That is the body of ewe: a place to work that keeps itself in order, built on Arch Linux and Hyprland.'
+		},
+		{
+			part: 'head',
+			title: 'The head is ewe itself',
+			body: 'Somebody has to decide: which file system, which drivers, which mail app. ewe decides, shows you every answer before it writes anything, and makes its own apps so that they all match. The head wears your accent color, and so does the rest of the desktop.'
+		},
+		{
+			part: 'earring',
+			title: 'The earring is a plugin',
+			body: 'You put it on, and you can take it off. The dock, your phone, music and fourteen more come with ewe, and none of them is installed until you ask. You can make your own too.'
+		},
+		{
+			part: 'lines',
+			title: 'The lines underneath are one file',
+			body: 'You never see them, but every part stands on them. In ewe that is ewe.conf: your whole setup in one file you can read, kept in your own Nextcloud and never on a server of ours.'
+		}
+	];
+	let part = $state('');
+
+	// The accents of Settings → Appearance; on a light page the head takes the
+	// accent's darker step, the way it does on the desktop.
+	const ACCENTS = ACCENT_PRESETS.map(({ name, hex }) => ({
+		name,
+		dark: hex,
+		light: accentRamp(hex)[ACCENT_STEP.light['accent-pressed']]
+	}));
+	let accent = $state(ACCENTS[0]);
+	const recolor = $derived(`--head-dark:${accent.dark};--head-light:${accent.light}`);
 </script>
 
 <svelte:head>
@@ -37,20 +74,8 @@
 </svelte:head>
 
 <!-- ── hero ─────────────────────────────────────────────────────────────── -->
-<section class="hero">
-	<!-- The wallpaper the screenshots below were taken on — ewe, literally.
-	     The photo and everything drawn on it wear Ewe Dark whatever the page
-	     wears, the rule the lock screen follows, so the copy reads the same
-	     over the picture in both schemes. -->
-	<div class="meadow" data-scheme="ewe-dark" aria-hidden="true">
-		<picture>
-			<source srcset="/img/meadow.webp" type="image/webp" />
-			<!-- the largest paint on the page: fetched first, decoded in step -->
-			<img src="/img/meadow.jpg" alt="" width="2400" height="1350" fetchpriority="high" />
-		</picture>
-	</div>
-
-	<div class="wrap hero-in" data-scheme="ewe-dark">
+<section class="hero recolor" style={recolor}>
+	<div class="wrap wide hero-in">
 		<a class="news" href="/download/">
 			<span class="dot"></span>ewe {VERSION} is out
 			<Icon name="arrow-right" size={14} />
@@ -58,7 +83,7 @@
 		<h1 class="hero-title">A whole desktop, already <mark>decided</mark>.</h1>
 		<p class="lede">
 			ewe is a complete, Arch-based operating system. One ISO, about ten minutes, and a finished
-			desktop — with its own browser, password manager and companion.
+			desktop with its own browser, password manager and companion.
 		</p>
 		<div class="btns center">
 			<a class="btn primary lg" href="/download/">
@@ -75,21 +100,88 @@
 	</div>
 
 	<div class="wrap wide">
-		<div class="stage" data-scheme="ewe-dark">
-			<Shot
-				priority
-				src="/img/settings"
-				fallback="jpg"
-				w={2560}
-				h={1440}
-				alt="The ewe desktop over a photo of a meadow: the bar across the top, the Dock plugin along the bottom, and ewe Settings in the middle. Its sidebar has a search field and four groups: Look, Desktop, Devices and System. The Appearance page is open, with Ewe Dark chosen as the scheme, gold chosen as the accent, and settings for corners, density, outlines, Glass and windows."
-			/>
+		<div class="stage">
+			<Intro />
 		</div>
 		<p class="figcap center">
-			A real session with the Dock plugin, and ewe Settings open on Appearance. Everything is in Ewe
-			Dark and the gold accent ewe starts with.
+			<kbd>Super</kbd> + <kbd>Enter</kbd> opens a window, and the others make room. Five of them are the
+			body of a sheep.
 		</p>
 	</div>
+</section>
+
+<!-- ── what the logo says ───────────────────────────────────────────────── -->
+<section class="wrap wide block recolor" id="logo" style={recolor}>
+	<div class="head">
+		<p class="eyebrow">What ewe stands for</p>
+		<h2>The whole idea is in the logo.</h2>
+	</div>
+	<div class="idea">
+		<figure class="plan">
+			<svg class="cons" data-part={part || null} viewBox="-20 -20 552 552" role="img" aria-label="Construction drawing of the logo: dashed lines set the edges of the five windows, two circles make the head, and a tilted ring goes through its ear.">
+				<g class="p-lines">
+					<path d="M128 0L128 512"/>
+					<path d="M272 0L272 512"/>
+					<path d="M288 0L288 512"/>
+					<path d="M380 0L380 512"/>
+					<path d="M396 0L396 512"/>
+					<path d="M488 0L488 512"/>
+					<path d="M0 76L512 76"/>
+					<path d="M0 436L512 436"/>
+					<path d="M0 256L512 256"/>
+				</g>
+				<g class="p-windows">
+					<path d="M164 76L264 76A8 8 0 0 1 272 84L272 428A8 8 0 0 1 264 436L164 436A36 36 0 0 1 128 400L128 384.7A6 6 0 0 1 133.5 378.8A61 61 0 0 0 188.4 326.8L194.1 287.2A6 6 0 0 1 201.1 282.2A64.1 64.1 0 0 0 230.4 280.6A36 36 0 0 0 256.2 244.2A79.3 79.3 0 0 0 199.7 172.2A6 6 0 0 1 196.4 169.8A82 82 0 0 0 133.6 133.2A6 6 0 0 1 128 127.2L128 112A36 36 0 0 1 164 76ZM296 76H372A8 8 0 0 1 380 84V256A8 8 0 0 1 372 264H296A8 8 0 0 1 288 256V84A8 8 0 0 1 296 76ZM296 280H372A8 8 0 0 1 380 288V428A8 8 0 0 1 372 436H296A8 8 0 0 1 288 428V288A8 8 0 0 1 296 280ZM404 76H452A36 36 0 0 1 488 112V224A8 8 0 0 1 480 232H404A8 8 0 0 1 396 224V84A8 8 0 0 1 404 76ZM404 248H480A8 8 0 0 1 488 256V400A36 36 0 0 1 452 436H404A8 8 0 0 1 396 428V256A8 8 0 0 1 404 248Z"/>
+				</g>
+				<g class="p-head">
+					<path d="M79.6 183A58 58 0 0 1 176.4 183A30 30 0 0 0 192.8 195.2A55.3 55.3 0 0 1 232.2 245.4A12 12 0 0 1 223.6 257.5A40.1 40.1 0 0 1 187.4 250.4A8 8 0 0 0 174.5 255.5L164.6 323.3A37 37 0 0 1 91.4 323.3L81.5 255.5A8 8 0 0 0 68.6 250.4A40.1 40.1 0 0 1 65 252.9Q63.2 254 62.9 251.8A20 27 5 0 0 45.6 232A7 7 0 0 0 44.4 246A6 13 5 0 1 49.3 256.5Q49.3 258.7 47.1 259A40.1 40.1 0 0 1 32.4 257.5A12 12 0 0 1 23.8 245.4A55.3 55.3 0 0 1 63.2 195.2A30 30 0 0 0 79.6 183Z"/>
+					<circle class="circle" cx="128" cy="215" r="58"/>
+					<circle class="centre" cx="128" cy="215" r="2.5"/>
+					<circle class="circle" cx="128" cy="318" r="37"/>
+					<circle class="centre" cx="128" cy="318" r="2.5"/>
+				</g>
+				<g class="p-earring">
+					<path d="M41.8 281.9A16 23 5 0 1 29.4 248.7L34.7 251.5A10 17 5 0 0 42.1 275.9Z"/>
+					<path d="M45.3 236A16 23 5 0 1 41.3 281.8A16 23 5 0 1 27.5 264.7A16.6 16.6 0 0 0 41.8 275.9A10 17 5 0 0 44.7 242A3 3 0 0 1 45.3 236Z"/>
+					<ellipse class="circle" cx="45" cy="259" rx="16" ry="23" transform="rotate(5 45 239)"/>
+					<circle class="centre" cx="45" cy="239" r="2.5"/>
+				</g>
+			</svg>
+			<figcaption>
+				How it is built: a body 360 units square, 16 between the windows, 24 around the head. The head
+				is two circles; the earring is a round ring seen at an angle.
+			</figcaption>
+		</figure>
+
+		<ol class="ideas">
+			{#each IDEAS as idea}
+				<li onpointerenter={() => (part = idea.part)} onpointerleave={() => (part = '')}>
+					<span class="glyph"><Logo size={56} only={idea.part} /></span>
+					<div>
+						<h3>{idea.title}</h3>
+						<p>{idea.body}</p>
+						{#if idea.part === 'head'}
+							<div class="dots" role="group" aria-label="Try an accent color on the logo">
+								{#each ACCENTS as a}
+									<button
+										aria-label={a.name}
+										title={a.name}
+										aria-pressed={accent.name === a.name}
+										style="--dot:{a.dark}"
+										onclick={() => (accent = a)}
+									></button>
+								{/each}
+							</div>
+						{/if}
+					</div>
+				</li>
+			{/each}
+		</ol>
+	</div>
+	<p class="belief">
+		Decided for you, never locked. Underneath it's ordinary Arch and free software: swap any app,
+		remove any package, or fork the lot. <a href="/how/">How it works</a>
+	</p>
 </section>
 
 <!-- ── built on ─────────────────────────────────────────────────────────── -->
@@ -149,7 +241,7 @@
 				<source srcset="/img/launcher.webp" type="image/webp" />
 				<img
 					src="/img/launcher.jpg"
-					alt="The launcher open over the desktop: a search field for apps, settings and files above a list of apps (ewe Browser, ewe Safe, ewe Settings, ewe Sync, Files, kitty, Komble, mpv Media Player), the first one selected, and the keys to move, open and close along the bottom."
+					alt="The launcher open over the desktop: a search field for apps, settings and files above a list of apps (ewe Browser, Safe, Settings, Sync, Files, kitty, Komble, mpv Media Player), the first one selected, and the keys to move, open and close along the bottom."
 					width="1320"
 					height="1030"
 					loading="lazy"
@@ -165,21 +257,21 @@
 		</a>
 		<a class="card act tile" href="/docs/apps/browser/">
 			<span class="ico"><Icon name="compass" size={18} /></span>
-			<h3>ewe Web</h3>
+			<h3>Web</h3>
 			<p>The browser: Firefox's engine in an ewe window, with workspaces, split view and your passwords built in.</p>
-			<span class="go">ewe Web <Icon name="arrow-right" size={14} /></span>
+			<span class="go">Web <Icon name="arrow-right" size={14} /></span>
 		</a>
 		<a class="card act tile" href="/docs/apps/safe/">
 			<span class="ico"><Icon name="vault" size={18} /></span>
-			<h3>ewe Safe</h3>
+			<h3>Safe</h3>
 			<p>A password manager of your own: logins, cards, passkeys and SSH keys, encrypted, in your Nextcloud.</p>
-			<span class="go">ewe Safe <Icon name="arrow-right" size={14} /></span>
+			<span class="go">Safe <Icon name="arrow-right" size={14} /></span>
 		</a>
 		<a class="card act tile" href="/docs/apps/mail/">
 			<span class="ico"><Icon name="mail" size={18} /></span>
-			<h3>ewe Mail</h3>
+			<h3>Mail</h3>
 			<p>Gmail and any other mailbox in one inbox. Read, reply, write and search, with an Undo for every send.</p>
-			<span class="go">ewe Mail <Icon name="arrow-right" size={14} /></span>
+			<span class="go">Mail <Icon name="arrow-right" size={14} /></span>
 		</a>
 		<a class="card act tile" href="/theming/">
 			<span class="ico"><Icon name="palette" size={18} /></span>
@@ -230,7 +322,7 @@
 			<span class="ico"><Icon name="puzzle" size={18} /></span>
 			<h3>Seventeen plugins, your pick</h3>
 			<p>
-				The dock, ewe Safe, Shaun, music, Places, clipboard, screenshots, mail, Slack, your phone, Cast to
+				The dock, Safe, Shaun, music, Places, clipboard, screenshots, mail, Slack, your phone, Cast to
 				TV, VPN, SSH and more ship with ewe — and install only when you ask.
 			</p>
 			<span class="go">See all seventeen <Icon name="arrow-right" size={14} /></span>
@@ -254,7 +346,7 @@
 			<thead>
 				<tr>
 					<th scope="col">A normal Arch install asks</th>
-					<th scope="col"><img class="logo-on-dark" src="/ewe-logo.png" alt="" width="18" height="18" /><img class="logo-on-light" src="/ewe-logo-light.png" alt="" width="18" height="18" /> ewe decides</th>
+					<th scope="col"><Logo size={20} /> ewe decides</th>
 				</tr>
 			</thead>
 			<tbody>
@@ -294,6 +386,7 @@
 <!-- ── honestly ─────────────────────────────────────────────────────────── -->
 <section class="wrap wide block">
 	<div class="finale">
+		<span class="watermark" aria-hidden="true"><Logo size={208} mono /></span>
 		<p class="eyebrow">Honestly</p>
 		<h2>It's a beta.</h2>
 		<p>
@@ -311,48 +404,9 @@
 <style>
 	/* ── hero ─────────────────────────────────────────────────────────── */
 	.hero {
-		position: relative;
-		isolation: isolate;
-		overflow: clip;
-		/* the photo runs up under the bar */
-		margin-top: calc(-1 * var(--header-h));
-		padding-block: calc(var(--header-h) + var(--space-xl)) 0;
+		padding-block: var(--space-lg) 0;
 		text-align: center;
-		/* the ground the picture dissolves into: read here, in the page's own
-		   scheme, so the Ewe Dark block below cannot change it */
-		--fade-to: var(--surface-base);
 	}
-
-	.meadow {
-		position: absolute;
-		inset: 0;
-		z-index: -1;
-		pointer-events: none;
-	}
-	.meadow img {
-		position: absolute;
-		inset: 0;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-		object-position: 50% 30%;
-	}
-	/* One wash, in Ewe Dark's own ground, so text holds over any part of the
-	   photo; then the picture fades into the page below it. */
-	.meadow::after {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background: linear-gradient(
-			to bottom,
-			color-mix(in srgb, var(--surface-base) 55%, transparent) 0%,
-			color-mix(in srgb, var(--surface-base) 35%, transparent) 34%,
-			color-mix(in srgb, var(--fade-to) 55%, transparent) 70%,
-			color-mix(in srgb, var(--fade-to) 92%, transparent) 86%,
-			var(--fade-to) 97%
-		);
-	}
-
 	.hero-in {
 		display: flex;
 		flex-direction: column;
@@ -366,10 +420,8 @@
 		height: var(--control-md);
 		padding: 0 calc(var(--space-s) + var(--space-xs));
 		border-radius: var(--fully-rounded);
-		background: var(--glass-raised);
-		border: var(--border-width-1) solid var(--glass-border);
-		backdrop-filter: blur(var(--blur-glass));
-		-webkit-backdrop-filter: blur(var(--blur-glass));
+		background: var(--surface-raised);
+		border: var(--border-width-1) solid var(--border-subtle);
 		font-size: var(--font-size-md);
 		line-height: var(--line-height-md);
 		color: var(--text-secondary);
@@ -379,7 +431,7 @@
 			color var(--dur-fast) var(--ease-out);
 	}
 	.news:hover {
-		background: var(--glass-hover);
+		background: var(--surface-hover);
 		color: var(--text-primary);
 	}
 	.dot {
@@ -389,14 +441,14 @@
 		background: var(--warning);
 	}
 
-	/* display-xl on a wide screen, down to display on a phone */
+	/* one line on a wide screen, so the whole picture fits under it */
 	.hero-title {
-		margin-top: var(--space-lg);
-		max-width: 16ch;
-		font-size: clamp(var(--font-size-4xl), 9vw, var(--font-size-6xl));
-		line-height: clamp(var(--line-height-4xl), 10.5vw, var(--line-height-6xl));
+		margin-top: var(--space-md);
+		font-size: clamp(var(--font-size-4xl), 5.2vw, var(--font-size-6xl));
+		line-height: 1.12;
 		font-weight: var(--font-weight-light);
 		letter-spacing: var(--tracking-tightest);
+		text-wrap: balance;
 	}
 	/* one word marked, the way you would underline it on paper */
 	mark {
@@ -408,7 +460,7 @@
 
 	.hero .lede {
 		margin: var(--space-md) auto 0;
-		max-width: 38rem;
+		max-width: 46rem;
 		color: var(--text-primary);
 	}
 	.hero .btns {
@@ -439,18 +491,152 @@
 		color: var(--text-muted);
 	}
 
-	/* ── the screenshot, on a glass stage over the photo ──────────────── */
+	/* ── the intro: as large as still fits under the words ─────────────── */
 	.stage {
-		margin-top: var(--space-xl);
-		padding: var(--space-s);
-		border-radius: calc(var(--rounded) + var(--space-s));
-		background: var(--glass-raised);
-		border: var(--border-width-1) solid var(--glass-border);
-		backdrop-filter: blur(var(--blur-glass));
-		-webkit-backdrop-filter: blur(var(--blur-glass));
+		width: min(100%, max(20rem, (100svh - var(--header-h) - 24rem) * 1.6));
+		margin: var(--space-lg) auto 0;
 	}
-	.stage :global(.shot picture) {
-		border-color: var(--glass-border);
+	.hero kbd {
+		font-size: var(--font-size-s);
+	}
+
+	/* ── what the logo says ──────────────────────────────────────────── */
+	.idea {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+		gap: calc(var(--space-xl) + var(--space-md));
+		align-items: start;
+	}
+	.plan {
+		position: sticky;
+		top: calc(var(--header-h) + var(--space-md));
+		margin: 0;
+	}
+	.cons {
+		display: block;
+		width: 100%;
+		height: auto;
+		border-radius: var(--rounded);
+		border: var(--border-width-1) solid var(--border-subtle);
+		background: var(--surface-raised);
+		fill: var(--text-primary);
+	}
+	.cons g {
+		transition: opacity var(--dur-base) var(--ease-out);
+	}
+	.p-lines {
+		fill: none;
+		stroke: var(--text-primary);
+		stroke-opacity: 0.3;
+		stroke-dasharray: 5 6;
+	}
+	.p-windows path,
+	.p-head path,
+	.p-earring path {
+		fill-opacity: 0.2;
+		transition:
+			fill-opacity var(--dur-base) var(--ease-out),
+			fill var(--dur-base) var(--ease-out);
+	}
+	.circle {
+		fill: none;
+		stroke: var(--text-primary);
+		stroke-opacity: 0.75;
+		stroke-width: 1.5;
+	}
+	.centre {
+		fill: var(--logo-head);
+	}
+	/* the idea under the pointer lights its part of the drawing */
+	.cons[data-part='windows'] .p-windows path,
+	.cons[data-part='earring'] .p-earring path {
+		fill-opacity: 1;
+	}
+	.cons[data-part='head'] .p-head path {
+		fill: var(--logo-head);
+		fill-opacity: 1;
+	}
+	.cons[data-part='lines'] .p-lines {
+		stroke: var(--logo-head);
+		stroke-opacity: 1;
+		stroke-width: 2;
+	}
+	.plan figcaption {
+		margin-top: var(--space-s);
+		font-size: var(--font-size-md);
+		line-height: var(--line-height-md);
+		color: var(--text-muted);
+	}
+	.ideas {
+		display: grid;
+		gap: var(--space-xl);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		max-width: none;
+	}
+	.ideas li {
+		display: grid;
+		grid-template-columns: 56px minmax(0, 1fr);
+		gap: var(--space-lg);
+		margin: 0;
+	}
+	.glyph {
+		padding-top: var(--space-xs);
+		color: var(--text-primary);
+	}
+	.ideas h3 {
+		margin: 0;
+		font-size: var(--font-size-xl);
+		line-height: var(--line-height-xl);
+		font-weight: var(--font-weight-medium);
+	}
+	.ideas p {
+		margin: var(--space-s) 0 0;
+		color: var(--text-secondary);
+	}
+	.dots {
+		display: flex;
+		flex-wrap: wrap;
+		margin: var(--space-s) 0 0 calc(-1 * var(--space-xs));
+	}
+	/* a 24px dot in a 32px target */
+	.dots button {
+		width: var(--control-lg);
+		height: var(--control-lg);
+		padding: 0;
+		border: var(--space-xs) solid transparent;
+		border-radius: var(--fully-rounded);
+		background: var(--dot) padding-box;
+		cursor: pointer;
+	}
+	.dots button[aria-pressed='true'] {
+		box-shadow: inset 0 0 0 var(--border-width-2) var(--text-primary);
+	}
+	.belief {
+		margin: var(--space-xl) auto 0;
+		max-width: 42rem;
+		text-align: center;
+		font-size: var(--font-size-lg);
+		line-height: var(--line-height-lg);
+		color: var(--text-secondary);
+	}
+	@media (max-width: 860px) {
+		.idea {
+			grid-template-columns: 1fr;
+			gap: var(--space-xl);
+		}
+		.plan {
+			position: static;
+			max-width: 26rem;
+			margin-inline: auto;
+		}
+	}
+	@media (max-width: 520px) {
+		.ideas li {
+			grid-template-columns: 1fr;
+			gap: var(--space-s);
+		}
 	}
 	.figcap.center {
 		text-align: center;
@@ -488,6 +674,10 @@
 		max-width: 42rem;
 		margin: 0 auto var(--space-lg);
 		text-align: center;
+	}
+	.head .eyebrow,
+	.finale .eyebrow {
+		margin-inline: auto;
 	}
 	.head p:not(.eyebrow) {
 		margin: var(--space-md) auto 0;
@@ -674,8 +864,9 @@
 		color: var(--text-muted);
 		background: var(--surface-base);
 	}
-	.versus thead img {
-		vertical-align: -4px;
+	.versus thead :global(.logo) {
+		display: inline-block;
+		vertical-align: -3px;
 		margin-right: var(--space-xs);
 	}
 	.versus tbody th {
@@ -707,16 +898,17 @@
 		border: var(--border-width-1) solid var(--border-subtle);
 		text-align: center;
 	}
-	.finale::after {
-		content: '';
+	.watermark {
 		position: absolute;
 		right: 4%;
 		bottom: 8%;
 		z-index: -1;
-		width: min(11rem, 30%);
-		aspect-ratio: 1;
-		background: url('/ewe-logo.png') center / contain no-repeat;
-		opacity: 0.07;
+		opacity: 0.06;
+	}
+	@media (max-width: 720px) {
+		.watermark {
+			display: none;
+		}
 	}
 	.finale p:not(.eyebrow) {
 		margin: var(--space-md) auto 0;

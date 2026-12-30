@@ -4,15 +4,15 @@
 </script>
 
 <svelte:head>
-	<title>ewe Web — ewe docs</title>
+	<title>Web — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe Web, ewe's web browser: Firefox's engine in an ewe window. Tabs in a sidebar, workspaces, split view, Peek, a home page, downloads in the dock, logins from ewe Safe, and browsing from your other computer."
+		content="Web, ewe's web browser: Firefox's engine in an ewe window. Tabs in a sidebar, workspaces, split view, Peek, a home page, downloads in the dock, logins from Safe, and browsing from your other computer."
 	/>
 </svelte:head>
 
 <p class="eyebrow">Apps</p>
-<h1>ewe Web.</h1>
+<h1>Web.</h1>
 <p class="lede">
 	ewe's web browser. Inside is Firefox's engine, so websites work as they do in Firefox. Around it is
 	an ewe window in your desktop's colors, light or dark. It comes with ewe and updates with the rest
@@ -21,9 +21,9 @@
 
 <Callout title="ewe Browser is gone">
 	<p>
-		ewe Web replaced the old ewe Browser. Since ewe 0.57.1 the update, <code>sudo pacman -Syu</code>,
+		Web replaced the old ewe Browser. Since ewe 0.57.1 the update, <code>sudo pacman -Syu</code>,
 		asks to replace ewe Browser and removes it. Your old bookmarks and history are not deleted: they
-		stay in <code>~/.config/ewe-browser</code>, and in your Nextcloud if you synced them. ewe Web
+		stay in <code>~/.config/ewe-browser</code>, and in your Nextcloud if you synced them. Web
 		can't bring them over yet.
 	</p>
 </Callout>
@@ -52,20 +52,20 @@
 </section>
 
 <section>
-	<h2>Signing in with ewe Safe</h2>
+	<h2>Signing in with Safe</h2>
 	<dl class="rows">
-		<div class="row"><dt>Sign in</dt><dd>On a site ewe Safe has a login for, its list shows under the username field by itself. Pick one and both fields fill. If ewe Safe is locked, it offers to unlock.</dd></div>
-		<div class="row"><dt>Sign in with Google</dt><dd>Or Apple, Microsoft, GitHub, GitLab, Facebook, X, LinkedIn, Discord, Slack. ewe Web asks to remember which account you used on a site, and offers it there next time.</dd></div>
-		<div class="row"><dt>Passkeys</dt><dd>When a site offers a passkey, ewe Safe can keep it, and then signs you in with it. <em>Another device</em> uses a security key instead.</dd></div>
-		<div class="row"><dt>Codes, cards, addresses</dt><dd>Click the field and pick. A card fills only on a secure page, after ewe Safe asks you.</dd></div>
+		<div class="row"><dt>Sign in</dt><dd>On a site Safe has a login for, its list shows under the username field by itself. Pick one and both fields fill. If Safe is locked, it offers to unlock.</dd></div>
+		<div class="row"><dt>Sign in with Google</dt><dd>Or Apple, Microsoft, GitHub, GitLab, Facebook, X, LinkedIn, Discord, Slack. Web asks to remember which account you used on a site, and offers it there next time.</dd></div>
+		<div class="row"><dt>Passkeys</dt><dd>When a site offers a passkey, Safe can keep it, and then signs you in with it. <em>Another device</em> uses a security key instead.</dd></div>
+		<div class="row"><dt>Codes, cards, addresses</dt><dd>Click the field and pick. A card fills only on a secure page, after Safe asks you.</dd></div>
 		<div class="row"><dt>The key</dt><dd>At the bottom of the sidebar, or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>: this site's logins and a search over all of them. Sign in, or copy a username, a password or a code.</dd></div>
-		<div class="row"><dt>Sign up</dt><dd>A new password field offers <em>Use a strong password</em>, made by ewe Safe.</dd></div>
-		<div class="row"><dt>Save</dt><dd>After you sign in or sign up, ewe Web asks to save the login to ewe Safe: <em>Save</em>, <em>Not now</em> or <em>Never for this site</em>. A changed password offers <em>Update</em>.</dd></div>
+		<div class="row"><dt>Sign up</dt><dd>A new password field offers <em>Use a strong password</em>, made by Safe.</dd></div>
+		<div class="row"><dt>Save</dt><dd>After you sign in or sign up, Web asks to save the login to Safe: <em>Save</em>, <em>Not now</em> or <em>Never for this site</em>. A changed password offers <em>Update</em>.</dd></div>
 	</dl>
 	<Callout>
 		<p>
-			ewe Safe is the only password manager in ewe Web. Firefox's own password and form saving is
-			turned off, so your passwords live in one place. <a href="/docs/apps/safe/">About ewe Safe →</a>
+			Safe is the only password manager in Web. Firefox's own password and form saving is
+			turned off, so your passwords live in one place. <a href="/docs/apps/safe/">About Safe →</a>
 		</p>
 	</Callout>
 </section>
@@ -74,7 +74,7 @@
 	<h2>Downloads</h2>
 	<dl class="rows">
 		<div class="row"><dt>The list</dt><dd>A button at the bottom of the sidebar, while there are downloads. A ring goes round it while one runs. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Y</kbd> opens it too: pause, resume, cancel, try again, or show the file in its folder.</dd></div>
-		<div class="row"><dt>The dock</dt><dd>With the Dock plugin, the dock shows ewe Web's downloads as well. <a href="/docs/plugins/built-in/">The Dock →</a></dd></div>
+		<div class="row"><dt>The dock</dt><dd>With the Dock plugin, the dock shows Web's downloads as well. <a href="/docs/plugins/built-in/">The Dock →</a></dd></div>
 	</dl>
 </section>
 
@@ -94,18 +94,18 @@
 		<div class="row"><dt>Nothing to Mozilla</dt><dd>No usage data, no studies, no Mozilla account, no sponsored tiles, no Pocket.</dd></div>
 		<div class="row"><dt>No Google</dt><dd>Google Safe Browsing is off; ewe ships nothing from Google. When a site asks for your location and you allow it, the location comes from BeaconDB, an open service.</dd></div>
 		<div class="row"><dt>Light or dark</dt><dd>Websites get the same light or dark as your desktop.</dd></div>
-		<div class="row"><dt>Your data</dt><dd>Bookmarks, history and open tabs stay on this computer. ewe Web does not sync them yet.</dd></div>
+		<div class="row"><dt>Your data</dt><dd>Bookmarks, history and open tabs stay on this computer. Web does not sync them yet.</dd></div>
 	</dl>
 </section>
 
 <section>
 	<h2>Settings and the rest</h2>
 	<dl class="rows">
-		<div class="row"><dt>Settings</dt><dd>Firefox's own settings, in ewe's look. Passwords, the browser's theme and <em>Make default</em> are not there: ewe Safe and ewe Settings do those. The default browser is in ewe Settings → Default apps.</dd></div>
-		<div class="row"><dt>Your ewe account</dt><dd>The button at the bottom left of the sidebar shows who is signed in to ewe. It opens ewe Sync.</dd></div>
+		<div class="row"><dt>Settings</dt><dd>Firefox's own settings, in ewe's look. Passwords, the browser's theme and <em>Make default</em> are not there: Safe and Settings do those. The default browser is in Settings → Default apps.</dd></div>
+		<div class="row"><dt>Your ewe account</dt><dd>The button at the bottom left of the sidebar shows who is signed in to ewe. It opens Sync.</dd></div>
 		<div class="row"><dt>From another browser</dt><dd>Settings → Account and sync can import bookmarks and history from another browser.</dd></div>
 		<div class="row"><dt>Add-ons</dt><dd>From addons.mozilla.org, as in Firefox.</dd></div>
-		<div class="row"><dt>Spelling</dt><dd>Right-click a word for suggestions. ewe Web checks with the dictionaries on your computer; ewe Settings → Language → Spell checking adds more.</dd></div>
+		<div class="row"><dt>Spelling</dt><dd>Right-click a word for suggestions. Web checks with the dictionaries on your computer; Settings → Language → Spell checking adds more.</dd></div>
 		<div class="row"><dt>Memory</dt><dd>When the computer runs low on memory, a tab you haven't looked at for a while goes to sleep. It loads again when you open it.</dd></div>
 		<div class="row"><dt>Its own profile</dt><dd><code>~/.mozilla/ewe-web</code>. It shares nothing with Firefox.</dd></div>
 	</dl>

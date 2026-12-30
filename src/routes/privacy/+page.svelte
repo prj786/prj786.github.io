@@ -28,7 +28,7 @@
 		<p>
 			This policy applies to <strong>ewe</strong>, a free and open-source, Arch-based operating system,
 			and to everything shipped with it: the installer, the ewe desktop and its shell, the
-			<strong>Komble</strong> software manager, the <strong>ewe Settings</strong> app, <strong>ewe Cast</strong> (the casting
+			<strong>Komble</strong> software manager, the <strong>Settings</strong> app, <strong>Cast</strong> (the casting
 			daemon), the <a href="/docs/cli/ewe-conf/"><code>ewe-conf</code></a> configuration tool and the <a href="/docs/cli/ewe-auth/"><code>ewe-auth</code></a> sign-in
 			broker. It also covers this website, <strong>prj786.github.io</strong>.
 		</p>
@@ -62,7 +62,7 @@
 			choose the server — one you run, or a hosted provider — and ewe uses Nextcloud's own browser
 			login: your server's page authenticates you, and ewe receives an <em>app password</em> scoped
 			to your account. ewe never sees or stores your real password. With that account ewe does
-			these three things, plus what ewe Safe stores there if you ask it to (below):
+			these three things, plus what Safe stores there if you ask it to (below):
 		</p>
 		<dl class="rows">
 			<div class="row">
@@ -89,20 +89,20 @@
 			</div>
 		</dl>
 		<p>
-			<strong>Mail</strong>, if you add an account, is handled by ewe Mail on your computer. It talks
+			<strong>Mail</strong>, if you add an account, is handled by Mail on your computer. It talks
 			over IMAP and SMTP to your own mail server, to read your messages and to send the ones you
 			write. Pictures from the web in a message are blocked until you allow them. The Mail plugin
-			shows the count and the notes from what ewe Mail already has. All of this data
+			shows the count and the notes from what Mail already has. All of this data
 			flows <strong>directly between your computer and your server</strong>. It is never sent to,
 			stored by, proxied through, or visible to the ewe project.
 		</p>
 	</section>
 
 	<section>
-		<h2>ewe Safe, ewe Web and Shaun</h2>
+		<h2>Safe, Web and Shaun</h2>
 		<dl class="rows">
 			<div class="row">
-				<dt>ewe Safe</dt>
+				<dt>Safe</dt>
 				<dd>
 					Your safe is encrypted on your computer with your master password before it is stored —
 					in your Nextcloud if you choose it, so your server only ever holds a locked file. Nobody
@@ -110,9 +110,9 @@
 				</dd>
 			</div>
 			<div class="row">
-				<dt>ewe Web</dt>
+				<dt>Web</dt>
 				<dd>
-					Your bookmarks, history and open tabs stay on your computer; ewe Web does not sync them.
+					Your bookmarks, history and open tabs stay on your computer; Web does not sync them.
 					It sends nothing to Mozilla on its own — no usage data, no studies — and Google Safe
 					Browsing is off. If a site asks for your location and you allow it, the location comes
 					from BeaconDB, an open location service. If you used the old ewe Browser's
@@ -147,17 +147,17 @@
 			<div class="row">
 				<dt><code>openid email profile</code></dt>
 				<dd>
-					Your name, email address and profile picture — shown in ewe Sync on your computer so you can see
+					Your name, email address and profile picture — shown in Sync on your computer so you can see
 					which account is connected.
 				</dd>
 			</div>
 			<div class="row">
 				<dt><code>gmail.modify</code></dt>
 				<dd>
-					Your Gmail, in ewe Mail on your own computer: reading, replying, writing, archiving,
+					Your Gmail, in Mail on your own computer: reading, replying, writing, archiving,
 					starring and deleting, and the count and notes in the bar. It lets ewe read, label, archive,
 					send and move mail to the Trash. It does not let ewe delete mail for good. Before ewe 0.51
-					this was <code>gmail.readonly</code>; reconnect Google once in ewe Sync to change it.
+					this was <code>gmail.readonly</code>; reconnect Google once in Sync to change it.
 				</dd>
 			</div>
 			<div class="row">
@@ -229,7 +229,7 @@
 		<h2>Revoking access and deleting your data</h2>
 		<ul>
 			<li>
-				<strong>Sign out</strong> in ewe Sync → Account. This revokes the app password on your
+				<strong>Sign out</strong> in Sync → Account. This revokes the app password on your
 				Nextcloud server and clears the keyring entry and every local cache. You can also revoke
 				“ewe (your computer)” from your account's <em>Security</em> page at any time.
 			</li>
