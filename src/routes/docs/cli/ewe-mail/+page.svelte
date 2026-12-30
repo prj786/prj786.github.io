@@ -19,7 +19,7 @@
 	<title>ewe-mail — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe-mail is the command behind the mail accounts of ewe Mail: add, list and remove IMAP and SMTP mailboxes, find their servers, and count unread mail — the password stays in the keyring."
+		content="ewe-mail is the command behind the mail accounts of Mail: add, list and remove IMAP and SMTP mailboxes, find their servers, and count unread mail — the password stays in the keyring."
 	/>
 </svelte:head>
 
@@ -32,7 +32,7 @@
 	<p>
 		Mail is deliberately not tied to your ewe account. The mailbox your Nextcloud provider gives you,
 		a mailbox you host, a work account — anything that speaks IMAP and SMTP works, as many as you
-		like. This tool adds them, and <a href="/docs/apps/mail/">ewe Mail</a> and the Mail plugin read
+		like. This tool adds them, and <a href="/docs/apps/mail/">Mail</a> and the Mail plugin read
 		them. Gmail goes through the optional <a href="/docs/cli/ewe-auth/">Google client</a> instead.
 	</p>
 	<p>
@@ -55,7 +55,7 @@
 <section>
 	<h2>Adding an account</h2>
 	<p>
-		<a href="/docs/cli/ewe-sync/">ewe Sync</a> → Mail has a form for this: type the address and the
+		<a href="/docs/cli/ewe-sync/">Sync</a> → Mail has a form for this: type the address and the
 		password, and the servers are found for you. From a terminal, the
 		password is given on standard input so it never appears in your shell history or in the process
 		list:
@@ -99,7 +99,7 @@ ewe-mail unseen --limit 5`}
 <section>
 	<h2>See also</h2>
 	<ul>
-		<li><a href="/docs/apps/mail/">ewe Mail</a> — the app that reads these accounts.</li>
+		<li><a href="/docs/apps/mail/">Mail</a> — the app that reads these accounts.</li>
 		<li><a href="/docs/account/mail-calendar/">Mail &amp; calendar</a> — both cards, in context.</li>
 		<li><a href="/docs/cli/ewe-auth/">ewe-auth</a> — the Gmail route, with your own client.</li>
 	</ul>

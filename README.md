@@ -41,7 +41,7 @@ src/routes/
   apps/              apps as eep cards: Get, how install/remove works (beta)
   theming/           one accent in, a whole system out — with a LIVE derivation
   how/               the one file, sync, and why decisions are a feature
-  docs/              install, the desktop, apps (ewe Mobile among them), account, the one file,
+  docs/              install, the desktop, apps (Mobile among them), account, the one file,
                      plugins, the CLI reference, shortcuts, updates, repositories, troubleshooting
   design/            the design system: tokens, color, type, motion, components, writing
   privacy/           privacy policy (Google OAuth verification)

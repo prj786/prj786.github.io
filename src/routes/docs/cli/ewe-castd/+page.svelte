@@ -16,7 +16,7 @@
 	<title>ewe-castd — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe-castd is ewe Cast, the headless casting daemon behind the Cast to TV plugin: it captures through the desktop portal and speaks Miracast and Chromecast itself, so no foreign window ever opens."
+		content="ewe-castd is Cast, the headless casting daemon behind the Cast to TV plugin: it captures through the desktop portal and speaks Miracast and Chromecast itself, so no foreign window ever opens."
 	/>
 </svelte:head>
 
@@ -29,7 +29,7 @@
 	<p>
 		Casting on Linux usually means launching somebody else's application — a window in a toolkit this
 		desktop does not use, controlled by killing the process. ewe does the protocols itself instead:
-		this daemon, ewe Cast, captures through the desktop portal and speaks to the television directly, so the
+		this daemon, Cast, captures through the desktop portal and speaks to the television directly, so the
 		whole flow stays in Quick settings and no foreign window ever appears.
 	</p>
 	<p>

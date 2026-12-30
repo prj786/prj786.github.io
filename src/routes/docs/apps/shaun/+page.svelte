@@ -49,7 +49,7 @@
 		<div class="row"><dt>Agents</dt><dd>What each of your AI agents is doing now. Click one to jump to its terminal.</dd></div>
 		<div class="row"><dt>Needs you</dt><dd>A disk that is almost full, updates waiting, a low battery.</dd></div>
 		<div class="row"><dt>Playing</dt><dd>What music or video is on.</dd></div>
-		<div class="row"><dt>Quick actions</dt><dd>Do not disturb, game mode, a screenshot, ewe Settings, Komble and lock, one click each.</dd></div>
+		<div class="row"><dt>Quick actions</dt><dd>Do not disturb, game mode, a screenshot, Settings, Komble and lock, one click each.</dd></div>
 		<div class="row"><dt>Chat</dt><dd>A line to type a question or a command.</dd></div>
 	</dl>
 </section>
@@ -77,15 +77,15 @@
 	<p>Type in the chat line. Everything here works with no AI at all.</p>
 	<dl class="rows">
 		<div class="row"><dt>The desktop</dt><dd>“volume 60”, “brightness up”, “wifi off”, “connect my airpods”. Switches come with Undo.</dd></div>
-		<div class="row"><dt>Apps and folders</dt><dd>“open ewe files”, “open kitty in documents”.</dd></div>
+		<div class="row"><dt>Apps and folders</dt><dd>“open files”, “open kitty in documents”.</dd></div>
 		<div class="row"><dt>Files</dt><dd>“find the pdf about the lease” lists what it finds, with Open and Show in folder.</dd></div>
-		<div class="row"><dt>Music and videos</dt><dd>“play jazz from my music” plays songs from your library in ewe Player. “play this link” plays the video link you copied, YouTube too. “what's playing” says what is on.</dd></div>
+		<div class="row"><dt>Music and videos</dt><dd>“play jazz from my music” plays songs from your library in Player. “play this link” plays the video link you copied, YouTube too. “what's playing” says what is on.</dd></div>
 		<div class="row"><dt>Keyboard languages</dt><dd>“switch to georgian keyboard”, “next layout”. “add japanese typing” helps you set up typing in Japanese, Chinese, Korean and more.</dd></div>
 		<div class="row"><dt>Settings</dt><dd>“dark mode”, “show the dock on all displays”, “fold the bar”. Shaun shows what it will change; press <em>Run</em>, and <em>Undo</em> puts it back.</dd></div>
 		<div class="row"><dt>Windows</dt><dd>“switch to workspace 3”, “make this window fullscreen”. Closing a window or quitting an app always asks first.</dd></div>
 		<div class="row"><dt>This computer</dt><dd>“how much battery do I have”, “why is my laptop slow”, “what's eating my disk”.</dd></div>
 		<div class="row"><dt>Timers and sums</dt><dd>“remind me in 10 minutes to call mum”, “what is 15% of 80”, “convert 10 km to miles”, “what time is it in tokyo”.</dd></div>
-		<div class="row"><dt>ewe Safe</dt><dd>“copy my GitHub password”. ewe Safe copies it and clears it later; Shaun never sees it. <a href="/docs/apps/safe/">About ewe Safe →</a></dd></div>
+		<div class="row"><dt>Safe</dt><dd>“copy my GitHub password”. Safe copies it and clears it later; Shaun never sees it. <a href="/docs/apps/safe/">About Safe →</a></dd></div>
 		<div class="row"><dt>Two at once</dt><dd>“dnd on and set a timer for 25 minutes”. Up to three things, with one Undo.</dd></div>
 	</dl>
 	<p>
@@ -124,12 +124,12 @@
 <section>
 	<h2>Why won't this play?</h2>
 	<p>
-		Copy the file or the link, or leave it open in ewe Player, and ask “why won't this play”. Shaun
+		Copy the file or the link, or leave it open in Player, and ask “why won't this play”. Shaun
 		names the format in plain words, says whether this computer can play it, and offers the fix or
 		<em>Open with another app</em>.
 	</p>
 	<p>
-		A YouTube link is a web page, not a video file: Shaun offers <em>Play in ewe Player</em>. Some
+		A YouTube link is a web page, not a video file: Shaun offers <em>Play in Player</em>. Some
 		sites lock their videos, like Vimeo and Netflix, and Shaun says so instead of trying.
 	</p>
 </section>
@@ -168,7 +168,7 @@
 	<p>
 		File names, song titles, your tabs and the names of your logins show in the notch only; the AI
 		never hears them. Anything that looks like a password, a PIN or a card number is refused: Shaun
-		will not remember it or write it into a note. And Shaun never sees your passwords at all: ewe Safe
+		will not remember it or write it into a note. And Shaun never sees your passwords at all: Safe
 		copies them itself.
 	</p>
 </section>

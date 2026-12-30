@@ -5,28 +5,28 @@
 </script>
 
 <svelte:head>
-	<title>ewe Mobile — ewe docs</title>
+	<title>Mobile — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe Mobile, your phone on your desktop: messages, contacts, notifications, files, its screen, its apps and a remote, in one ewe window over KDE Connect."
+		content="Mobile, your phone on your desktop: messages, contacts, notifications, files, its screen, its apps and a remote, in one ewe window over KDE Connect."
 	/>
 </svelte:head>
 
 <p class="eyebrow">Apps <span class="badge">Beta</span></p>
-<h1>ewe Mobile.</h1>
+<h1>Mobile.</h1>
 <p class="lede">
-	ewe Mobile is your phone on your desktop: messages, contacts, notifications, what is playing, files,
+	Mobile is your phone on your desktop: messages, contacts, notifications, what is playing, files,
 	its screen, its apps and a remote — one ewe window instead of KDE Connect's five. It is the window
-	over KDE Connect: the phone runs the KDE Connect app, and ewe Mobile is everything you see of it. It
+	over KDE Connect: the phone runs the KDE Connect app, and Mobile is everything you see of it. It
 	is a beta.
 </p>
 
 <section>
 	<h2>Set it up</h2>
 	<dl class="rows">
-		<div class="row"><dt>Install</dt><dd>Every new install has it (ewe OS 0.19 and later): open ewe Mobile from the launcher. On an older install, <code>sudo pacman -S ewe-mobile</code>. It brings <code>kdeconnect</code> and <code>sshfs</code>.</dd></div>
+		<div class="row"><dt>Install</dt><dd>Every new install has it (ewe OS 0.19 and later): open Mobile from the launcher. On an older install, <code>sudo pacman -S ewe-mobile</code>. It brings <code>kdeconnect</code> and <code>sshfs</code>.</dd></div>
 		<div class="row"><dt>On the phone</dt><dd>Install KDE Connect — from Google Play or F-Droid; on an iPhone, the App Store.</dd></div>
-		<div class="row"><dt>Pair</dt><dd>Open the app on the same Wi-Fi as this computer. In ewe Mobile, choose the phone under <em>Devices</em> and accept on it. Both show the same key: check that they match.</dd></div>
+		<div class="row"><dt>Pair</dt><dd>Open the app on the same Wi-Fi as this computer. In Mobile, choose the phone under <em>Devices</em> and accept on it. Both show the same key: check that they match.</dd></div>
 		<div class="row"><dt>The Phone plugin</dt><dd>The bar's phone glyph and the Quick settings page come from the Phone plugin, a separate install: <strong>Komble → Plugins → Phone</strong>. <a href="/docs/plugins/built-in/#talk">Built-in plugins →</a></dd></div>
 	</dl>
 </section>
@@ -39,7 +39,7 @@
 		<div class="row"><dt>Contacts</dt><dd>The phone's address book: search, message, have the phone dial, copy a number. It stays readable while the phone is away.</dd></div>
 		<div class="row"><dt>Notifications</dt><dd>What the phone is showing, by app. Dismiss one — on the phone too — or reply to the ones that take a reply.</dd></div>
 		<div class="row"><dt>Media</dt><dd>The phone's player: play, pause, skip, seek, volume, and which player.</dd></div>
-		<div class="row"><dt>Files</dt><dd>Send files, text and links — drop files anywhere on the window. Browse the phone's storage in ewe Files. Open what the phone sent.</dd></div>
+		<div class="row"><dt>Files</dt><dd>Send files, text and links — drop files anywhere on the window. Browse the phone's storage in Files. Open what the phone sent.</dd></div>
 		<div class="row"><dt>Screen</dt><dd>The phone's screen in a window on this computer. <a href="#screen">More below.</a></dd></div>
 		<div class="row"><dt>Apps</dt><dd>The phone's apps, searchable. A click opens one in its own window here when the debugging link is up, else on the phone; the menu offers both. They are kept while the phone is away.</dd></div>
 		<div class="row"><dt>Remote</dt><dd>This computer's mouse and keyboard on the phone. <a href="#remote">More below.</a></dd></div>
@@ -50,9 +50,9 @@
 <section>
 	<h2>Around the desktop</h2>
 	<dl class="rows">
-		<div class="row"><dt>Notifications</dt><dd>A phone notification is a desktop card with the app's own icon and name and a chip with the phone's name. Where the app takes a reply, the card has a field for it. A click opens ewe Mobile's Notifications page. The Phone plugin does this.</dd></div>
-		<div class="row"><dt>The dock</dt><dd>The Phone plugin adds a Phone button to the dock, on every display's dock. It shows while a phone is paired. Its card holds the phone's apps and its folders — Camera, Screenshots, Downloads, Documents, Music, Movies and the internal storage — and a click on a folder opens it in ewe Files.</dd></div>
-		<div class="row"><dt>ewe Files</dt><dd>A paired phone is a row under <em>Devices</em>. Press <em>Connect</em> while it is in reach, browse its storage, eject it when you are done. <a href="/docs/apps/files-player-viewer/">ewe Files →</a></dd></div>
+		<div class="row"><dt>Notifications</dt><dd>A phone notification is a desktop card with the app's own icon and name and a chip with the phone's name. Where the app takes a reply, the card has a field for it. A click opens Mobile's Notifications page. The Phone plugin does this.</dd></div>
+		<div class="row"><dt>The dock</dt><dd>The Phone plugin adds a Phone button to the dock, on every display's dock. It shows while a phone is paired. Its card holds the phone's apps and its folders — Camera, Screenshots, Downloads, Documents, Music, Movies and the internal storage — and a click on a folder opens it in Files.</dd></div>
+		<div class="row"><dt>Files</dt><dd>A paired phone is a row under <em>Devices</em>. Press <em>Connect</em> while it is in reach, browse its storage, eject it when you are done. <a href="/docs/apps/files-player-viewer/">Files →</a></dd></div>
 		<div class="row"><dt>The launcher</dt><dd>The phone's apps can sit in the launcher (<kbd>Super</kbd> <kbd>D</kbd>) beside your own, marked as phone apps. A switch on the Apps page (<em>Show the phone's apps in the launcher</em>) turns it off.</dd></div>
 	</dl>
 </section>
@@ -94,7 +94,7 @@
 <section>
 	<h2>On the phone</h2>
 	<dl class="rows">
-		<div class="row"><dt>The KDE Connect app</dt><dd>It works for everything in ewe Mobile except real app icons on the Apps page.</dd></div>
+		<div class="row"><dt>The KDE Connect app</dt><dd>It works for everything in Mobile except real app icons on the Apps page.</dd></div>
 		<div class="row"><dt>ewe Mobile for Android</dt><dd>ewe's own build of that app. It also sends the phone's apps and their icons. It is not released yet.</dd></div>
 	</dl>
 </section>

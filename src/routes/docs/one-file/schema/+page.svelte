@@ -109,7 +109,7 @@ base00 = "#282828"
 	<h2><code>[desktop.bar]</code></h2>
 	<p>
 		<code>enabled</code>, <code>show</code> for each indicator, and <code>icon_size</code>: small,
-		normal or large, default normal — ewe Settings → Layout → Top bar. A plugin's bar button and pill
+		normal or large, default normal — Settings → Layout → Top bar. A plugin's bar button and pill
 		glyph are <code>show."plugin:&lt;id&gt;"</code>, its <em>Show in the bar</em> switch, written by
 		<code>ewe-plugin bar</code> and Komble's plugin sheet. There is no height setting. The bar is its icons plus padding,
 		36, 40 or 48px, and text size 130% moves the icons one size up. The older <code>size</code> key
@@ -119,7 +119,7 @@ base00 = "#282828"
 		<code>layout</code> (ewe 0.52): <code>split</code>, the default — the bar on top, the dock at
 		the bottom — or <code>merged</code>: one full-width bar at the bottom, like the Windows
 		taskbar. The dock's apps and workspaces sit on its left, the status and the clock on its
-		right. It is 48px tall, 56px with large icons. ewe Settings → Layout → Top bar →
+		right. It is 48px tall, 56px with large icons. Settings → Layout → Top bar →
 		<em>Bar and dock</em>.
 	</p>
 	<Code
@@ -163,7 +163,7 @@ layout = "merged"     # one bar at the bottom`}
 	<p>
 		<code>mode</code>: <code>"separate"</code>, the default, gives every display its own workspaces
 		1, 2, 3 …, as on macOS; <code>"shared"</code> makes them one set across all displays, so switching
-		one switches every display. Switching modes moves no window. ewe Settings → Displays → Workspaces,
+		one switches every display. Switching modes moves no window. Settings → Displays → Workspaces,
 		shown with two or more displays.
 	</p>
 	<Code
@@ -205,8 +205,8 @@ mode = "shared"`}
 	<p>
 		Typing in other languages: <code>enabled</code> (true or false) and <code>engines</code>, the
 		languages in order — <code>"pinyin"</code>, <code>"mozc"</code>, <code>"hangul"</code> …
-		(<code>ewe-ime catalog</code> lists them). ewe Settings → Keyboard and mouse writes it. It syncs:
-		on a computer that doesn't have those languages installed, nothing changes, and ewe Settings offers
+		(<code>ewe-ime catalog</code> lists them). Settings → Keyboard and mouse writes it. It syncs:
+		on a computer that doesn't have those languages installed, nothing changes, and Settings offers
 		to install them.
 	</p>
 	<Code
@@ -222,13 +222,13 @@ engines = ["pinyin", "mozc"]`}
 	<p>
 		Spelling: <code>spellcheck</code> is the list of dictionaries, such as
 		<code>["en_US", "ka_GE"]</code> — unset means your display language's and US English — and
-		<code>check_spelling</code> turns checking as you type on or off, default true. ewe Settings →
-		Language writes it. A dictionary this computer doesn't have is skipped here. ewe Web does not
+		<code>check_spelling</code> turns checking as you type on or off, default true. Settings →
+		Language writes it. A dictionary this computer doesn't have is skipped here. Web does not
 		follow these keys yet: it checks with every dictionary on the computer.
 	</p>
 	<p class="muted">
 		The display language and the formats of dates and numbers belong to the computer, not to this
-		file: ewe Settings → Language and Time and place set them for this machine only.
+		file: Settings → Language and Time and place set them for this machine only.
 	</p>
 </section>
 
@@ -342,16 +342,16 @@ removed = ["ewe.clipboard"]
 <section>
 	<h2><code>[accounts.mail]</code></h2>
 	<p>
-		A mailbox you added in ewe Sync → Mail: its address, the incoming and outgoing servers, and the
+		A mailbox you added in Sync → Mail: its address, the incoming and outgoing servers, and the
 		user names. There is one section for each account. The password is in the keyring, never here.
-		ewe Mail and the Mail plugin read these.
+		Mail and the Mail plugin read these.
 	</p>
 </section>
 
 <section>
 	<h2><code>[mail]</code></h2>
 	<p>
-		The settings of <a href="/docs/apps/mail/">ewe Mail</a>, from ewe 0.51. Nothing secret.
+		The settings of <a href="/docs/apps/mail/">Mail</a>, from ewe 0.51. Nothing secret.
 	</p>
 	<dl class="rows">
 		<div class="row"><dt><code>remote_images</code></dt><dd><code>ask</code> (the default) blocks pictures from the web until you allow them; <code>always</code> shows them.</dd></div>
@@ -400,7 +400,7 @@ removed = ["ewe.clipboard"]
 	<h2><code>[desktop.browser]</code></h2>
 	<p>
 		Only for Helium, a browser ewe shipped long ago, on machines that still have it:
-		<code>layout</code> chooses its tab layout — vertical or horizontal. ewe Web has no key here;
+		<code>layout</code> chooses its tab layout — vertical or horizontal. Web has no key here;
 		it follows <code>[desktop.theme]</code>, the fonts and the motion settings by itself.
 	</p>
 </section>

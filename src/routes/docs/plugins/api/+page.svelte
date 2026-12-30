@@ -83,7 +83,7 @@
 	const shellCalls = [
 		['toast(text, kind)', 'A bottom-centre toast; kind is "", "info", "warning" or "danger", or an options object with actionLabel, action, icon, timeout.'],
 		['openQuickSettings(tab) · closeQuickSettings()', 'A built-in key or a plugin page’s quickPage.key — the same route as qs ipc call quicksettings tab <key>.'],
-		['openSettings(page) · openStore(page)', 'ewe Settings and Komble, focused if already open; page is forwarded (ewe-settings --page …, komble --<page>): "addons" opens Komble on Plugins, "options=" + pluginId opens your plugin’s sheet there (komble --options=<id>).'],
+		['openSettings(page) · openStore(page)', 'Settings and Komble, focused if already open; page is forwarded (ewe-settings --page …, komble --<page>): "addons" opens Komble on Plugins, "options=" + pluginId opens your plugin’s sheet there (komble --options=<id>).'],
 		['toggleOverview()', 'Open or close the Overview in-shell — what a dock’s Overview button does.'],
 		['launch(desktopId) · focusApp([classes])', 'Run a .desktop id (focusing an existing window first); bring a window of one of these classes forward. false when unknown.'],
 		['registerAction(name, fn) · runAction(name, anchor)', 'A named function a dockItem.action names, and how the dock — or another plugin — runs it.'],

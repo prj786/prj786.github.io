@@ -15,7 +15,7 @@
 		{ cmd: 'Settings & apps', does: 'The one file: which computer saved the backup and when, when this one last synced, the auto-sync switch, and Sync now / Back up / Restore.' },
 		{ cmd: 'Computers', does: 'Every computer that has backed up to the account, with its ewe version and how many apps it records.' },
 		{ cmd: 'Account', does: 'Sign in to your Nextcloud through the server’s own page; who you are, storage used, sign out. Links to providers where you can create an account.' },
-		{ cmd: 'Mail · Google', does: 'Your mail accounts for ewe Mail: any mailbox by address and password, as many as you like, and Google for Gmail if you brought your own client. If Gmail can only read, Google says so and offers Reconnect.' }
+		{ cmd: 'Mail · Google', does: 'Your mail accounts for Mail: any mailbox by address and password, as many as you like, and Google for Gmail if you brought your own client. If Gmail can only read, Google says so and offers Reconnect.' }
 	];
 </script>
 
@@ -23,21 +23,21 @@
 	<title>ewe-sync — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe-sync starts ewe Sync, the account app of ewe OS: your Nextcloud account, the one file, the computers that share it, and folder sync — with its state shown in the bar."
+		content="ewe-sync starts Sync, the account app of ewe OS: your Nextcloud account, the one file, the computers that share it, and folder sync — with its state shown in the bar."
 	/>
 </svelte:head>
 
 <p class="eyebrow">CLI reference</p>
 <h1><code class="title">ewe-sync</code></h1>
-<p class="lede">ewe Sync, the account app: your computers, the one file, your folders.</p>
+<p class="lede">Sync, the account app: your computers, the one file, your folders.</p>
 
 <section>
 	<h2>Why it exists</h2>
 	<p>
 		Sync used to be a button in several places at once, which meant no single program could say what
-		the state of your account was. ewe Sync takes that job whole: it is the only thing in ewe with a
-		sync button. Komble installs software and records it in the one file; ewe Settings edits the one
-		file; <strong>ewe Sync moves the one file and your folders between your computers</strong>.
+		the state of your account was. Sync takes that job whole: it is the only thing in ewe with a
+		sync button. Komble installs software and records it in the one file; Settings edits the one
+		file; <strong>Sync moves the one file and your folders between your computers</strong>.
 	</p>
 	<p>
 		It is a graphical application, not a shell tool — a thin interface over the commands documented
@@ -86,7 +86,7 @@
 	<Callout title="It cannot create accounts">
 		<p>
 			Nextcloud's user-creation interface needs administrator credentials, and a provider's signup
-			form is theirs. ewe Sync links to signup pages; you create the account in the browser and sign
+			form is theirs. Sync links to signup pages; you create the account in the browser and sign
 			in here.
 		</p>
 	</Callout>

@@ -22,7 +22,7 @@ export const ADDONS = [
 		icon: 'dock',
 		group: 'desk',
 		blurb: 'A dock along the bottom of the screen: your apps, your workspaces, minimized windows and downloads. With the Phone plugin, a Phone button too.',
-		use: 'Click an app to open it. A minimized window (Super+Z) waits here as a small picture — click it to bring it back. The ring at the end shows ewe Web’s downloads. The Phone button, once a phone is paired, opens the phone’s apps and folders.',
+		use: 'Click an app to open it. A minimized window (Super+Z) waits here as a small picture — click it to bring it back. The ring at the end shows Web’s downloads. The Phone button, once a phone is paired, opens the phone’s apps and folders.',
 		settings: 'Auto-hide, icon size, and which screens show it: the main one (the default), all of them — the others get a small dock with just their own workspaces and minimized windows — or none.'
 	},
 	{
@@ -92,11 +92,11 @@ export const ADDONS = [
 	},
 	{
 		id: 'ewe.safe',
-		name: 'ewe Safe',
+		name: 'Safe',
 		repo: 'ewe-plugin-safe',
 		icon: 'vault',
 		group: 'safety',
-		blurb: 'ewe Safe, the password manager, on your desktop: a lock in the bar, a Quick settings tile and Quick Access to every item.',
+		blurb: 'Safe, the password manager, on your desktop: a lock in the bar, a Quick settings tile and Quick Access to every item.',
 		use: 'Press the key, search, and copy a password, a username or a one-time code. Lock and unlock from the bar.',
 		keys: 'Super+Shift+P',
 		needs: 'ewe-safe',
@@ -108,7 +108,7 @@ export const ADDONS = [
 		repo: 'ewe-plugin-passwords',
 		icon: 'lock',
 		group: 'safety',
-		blurb: 'Fill a login into any app from your password manager — ewe Safe, 1Password, Bitwarden or pass.',
+		blurb: 'Fill a login into any app from your password manager — Safe, 1Password, Bitwarden or pass.',
 		use: 'In a login form, press the key, pick the login, and it is typed in for you.',
 		settings: 'Which password manager, press Enter after.',
 		keys: 'Super+P'
@@ -119,8 +119,8 @@ export const ADDONS = [
 		repo: 'ewe-plugin-mail',
 		icon: 'mail',
 		group: 'talk',
-		blurb: 'Your new mail at a glance: an envelope and a count in the bar, an Inbox page, and a note when mail arrives. It reads from ewe Mail.',
-		use: 'Click the envelope in the bar, or Mail in the shortcut row of Quick settings, to see your inbox. Click a note to open that message in ewe Mail. If Gmail can only read, it offers Reconnect Google.',
+		blurb: 'Your new mail at a glance: an envelope and a count in the bar, an Inbox page, and a note when mail arrives. It reads from Mail.',
+		use: 'Click the envelope in the bar, or Mail in the shortcut row of Quick settings, to see your inbox. Click a note to open that message in Mail. If Gmail can only read, it offers Reconnect Google.',
 		settings: 'Notifications for new mail.'
 	},
 	{
@@ -140,7 +140,7 @@ export const ADDONS = [
 		icon: 'smartphone',
 		group: 'talk',
 		blurb: 'Your phone on your desktop: its battery, its notifications as desktop cards, your text messages, and a Phone button in the dock.',
-		use: 'Pair your phone with the KDE Connect app, then open its page from the shortcut row in Quick settings, or press the Phone button in the dock for the phone’s apps and folders. For everything else it opens ewe Mobile.',
+		use: 'Pair your phone with the KDE Connect app, then open its page from the shortcut row in Quick settings, or press the Phone button in the dock for the phone’s apps and folders. For everything else it opens Mobile.',
 		needs: 'kdeconnect'
 	},
 	{

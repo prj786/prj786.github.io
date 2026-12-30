@@ -28,7 +28,7 @@
 		<div class="row"><dt>Your calendar</dt><dd>Read over CalDAV for the calendar widget. <a href="/docs/account/mail-calendar/">More →</a></dd></div>
 	</dl>
 	<p>
-		Mail is deliberately separate: <a href="/docs/apps/mail/">ewe Mail</a> shows Gmail and any other
+		Mail is deliberately separate: <a href="/docs/apps/mail/">Mail</a> shows Gmail and any other
 		mailbox, including the one your provider gives you with the Nextcloud account.
 	</p>
 </section>
@@ -36,7 +36,7 @@
 <section>
 	<h2>Signing in</h2>
 	<p>
-		The welcome flow and ewe Sync → Account both ask for the server address and open the browser.
+		The welcome flow and Sync → Account both ask for the server address and open the browser.
 		That is Nextcloud's own login flow: you sign in on your server's page — with your password, your
 		second factor, your single sign-on, whatever your server uses — and it asks whether to grant
 		access to <em>ewe</em> with your computer's name. It hands back an
