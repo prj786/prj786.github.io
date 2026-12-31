@@ -36,6 +36,11 @@
 		<div class="row"><dt>Excludes</dt><dd>Patterns to skip — build directories and version-control folders are the usual ones.</dd></div>
 	</dl>
 	<p>
+		A pair you add on another computer starts here by itself, with one exception: a hidden folder such
+		as <code>~/.ssh</code>, <code>~/bin</code>, or anything outside your home folder waits in
+		<em>Folders</em> until you press <em>Sync it here</em>.
+	</p>
+	<p>
 		Automatic runs honour the auto-sync switch; <em>Sync now</em> always runs. Runs are serialised,
 		one pair at a time.
 	</p>

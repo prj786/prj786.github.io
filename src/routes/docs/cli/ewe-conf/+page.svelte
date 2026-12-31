@@ -14,7 +14,9 @@
 		{ cmd: 'apply', args: '[--only <domain>] [--no-hooks]', does: 'Regenerate every runtime file from the document, re-theme the toolkits, poke the shell and reload Hyprland.', prints: 'nothing on success' },
 		{ cmd: 'push', args: '[--force] [--quiet]', does: 'Upload the file to the account named in [sync]. Refused when another machine saved since this one last synced — but not when the copy there holds bytes this machine sent itself.', prints: 'a JSON result' },
 		{ cmd: 'pull', args: '[--out <path>]', does: 'Download the account copy, keeping the previous local file as a timestamped backup. Run apply afterwards.', prints: 'a JSON result' },
-		{ cmd: 'sync-status', does: 'The remote copy and this machine’s sync record, side by side: who saved the backup and whether it was this machine, and what a push would answer right now.', prints: 'a JSON result' }
+		{ cmd: 'sync-status', does: 'The remote copy and this machine’s sync record, side by side: who saved the backup and whether it was this machine, and what a push would answer right now.', prints: 'a JSON result' },
+		{ cmd: 'held', args: '[--ask]', does: 'What another computer added to the file and waits for your yes here: start-up commands and shortcuts. --ask also sends the notification.', prints: 'a JSON result' },
+		{ cmd: 'allow', args: '<command> | --all', does: 'Say yes to a held command on this computer, or to all of them, and apply it.', prints: 'a JSON result' }
 	];
 
 	const domains = [
@@ -163,6 +165,7 @@ ewe-conf import`}
 		<div class="row"><dt><code>~/.config/hypr/generated/*</code><br /><code>~/.config/quickshell/*.json</code></dt><dd>Build artifacts. Never edit these: the next apply overwrites them.</dd></div>
 		<div class="row"><dt><code>~/.local/state/ewe/sync.json</code></dt><dd>What this machine last saw on the server: the ETag or file id, who saved it, when this machine synced, and the hash of the bytes it last pushed or pulled — plus those of any upload still in flight, so its own upload is never mistaken for another machine's. The whole conflict rule.</dd></div>
 		<div class="row"><dt><code>~/.config/ewe/cloud.json</code></dt><dd>Read for the account identity when signing in from a terminal. Written by <code>ewe-cloud</code>.</dd></div>
+		<div class="row"><dt><code>~/.local/state/ewe/commands-allowed.json</code></dt><dd>The commands from other computers you said yes to here. This computer's own; it never syncs.</dd></div>
 		<div class="row"><dt>Backups</dt><dd><code>pull</code> keeps the file it replaced as <code>ewe.conf.&lt;timestamp&gt;.bak</code>.</dd></div>
 	</dl>
 	<Callout type="warning" title="No secrets, ever">

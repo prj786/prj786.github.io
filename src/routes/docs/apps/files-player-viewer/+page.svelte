@@ -57,9 +57,9 @@
 	<Callout>
 		<p>
 			They replaced Nemo, Engrampa, imv, Zathura and mpv in ewe 0.44. After the update, ewe makes them
-			the default once for anything that still opened in the old apps; your own choices stay. The old apps
-			stay installed until you remove them:
-			<code>sudo pacman -Rns nemo engrampa imv zathura zathura-pdf-mupdf mpv-mpris mpv-uosc-git</code>.
+			the default once for anything that still opened in the old apps; your own choices stay. ewe offers
+			once to remove what it no longer uses; <code>ewe-tidy review</code> asks again. What you
+			installed yourself is left alone.
 		</p>
 	</Callout>
 </section>
