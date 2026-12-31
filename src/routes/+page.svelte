@@ -28,28 +28,29 @@
 		['#ff9f0a', 'of the orange preset']
 	].map(([hex, who]) => ({ who, ramp: accentRamp(hex) }));
 
-	// The logo's parts and what each one says about ewe. The last one is what the
-	// construction drawing shows and the logo does not: the lines underneath.
+	// The logo's parts, each one a trait of ewe's character (a part is never "this
+	// is feature X"). The last one is what the construction drawing shows and the
+	// logo does not: the lines underneath.
 	const IDEAS = [
 		{
 			part: 'windows',
-			title: 'The windows are your desktop',
-			body: 'Open one and the others move over to make room, so nothing hides behind anything and there is nothing to arrange. That is the body of ewe: a place to work that keeps itself in order, built on Arch Linux and Hyprland.'
+			title: 'Calm',
+			body: 'Open a window and the others move over to make room. Nothing hides behind anything and there is nothing to arrange, however much you have going on. That is the body of ewe: steady, and in order without being told.'
 		},
 		{
 			part: 'head',
-			title: 'The head is ewe itself',
+			title: 'A mind of its own',
 			body: 'Somebody has to decide: which file system, which drivers, which mail app. ewe decides, shows you every answer before it writes anything, and makes its own apps so that they all match. The head wears your accent color, and so does the rest of the desktop.'
 		},
 		{
 			part: 'earring',
-			title: 'The earring is a plugin',
-			body: 'You put it on, and you can take it off. The dock, your phone, music and fourteen more come with ewe, and none of them is installed until you ask. You can make your own too.'
+			title: 'Open to more',
+			body: 'A farm tags a sheep’s ear to say whose it is. ewe wears a ring instead, one it chose. It is complete as it is, and made to be added to: a dock, your phone, your music, something you wrote yourself. Put them on, take them off, and ewe is still ewe.'
 		},
 		{
 			part: 'lines',
-			title: 'The lines underneath are one file',
-			body: 'You never see them, but every part stands on them. In ewe that is ewe.conf: your whole setup in one file you can read, kept in your own Nextcloud and never on a server of ours.'
+			title: 'Nothing to hide',
+			body: 'The logo does not show these lines, but every part of it stands on them. In ewe that is ewe.conf: your whole setup in one file you can read, kept in your own Nextcloud and never on a server of ours.'
 		}
 	];
 	let part = $state('');
@@ -113,8 +114,8 @@
 <!-- ── what the logo says ───────────────────────────────────────────────── -->
 <section class="wrap wide block recolor" id="logo" style={recolor}>
 	<div class="head">
-		<p class="eyebrow">What ewe stands for</p>
-		<h2>The whole idea is in the logo.</h2>
+		<p class="eyebrow">What ewe is like</p>
+		<h2>The logo is a character.</h2>
 	</div>
 	<div class="idea">
 		<figure class="plan">

@@ -84,6 +84,20 @@ ewe-conf pull && ewe-conf apply  # your account → this machine, made live`}
 </section>
 
 <section>
+	<h2>Commands wait for you</h2>
+	<p>
+		Your settings can carry commands: an app that starts at sign-in, a shortcut that runs a script.
+		One you add on this computer works here at once. On your other computers it arrives switched off,
+		and a notification asks. Say yes in <em>Settings → Startup apps</em>, or with
+		<code>ewe-conf allow</code>. An app that is installed on both starts as before.
+	</p>
+	<p>
+		That way your account can change how your computers look, but never what they run: not even if
+		somebody else got into it.
+	</p>
+</section>
+
+<section>
 	<h2>What never syncs</h2>
 	<p>
 		Secrets. The file names accounts and never carries a password, a token or a private key — those
