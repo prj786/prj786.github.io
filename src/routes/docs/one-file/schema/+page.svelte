@@ -96,7 +96,8 @@ base00 = "#282828"
 <section>
 	<h2><code>[desktop.cursor]</code></h2>
 	<p>
-		<code>size</code> — 24, 36, 48, 60, 72 or 96, default 24. <code>color</code> — auto, white or
+		<code>theme</code> (ewe 0.62) — mocu, delta-sight or facet-spine, default mocu; the last two are
+		ewe's own. <code>size</code> — 24, 36, 48, 60, 72 or 96, default 24. <code>color</code> — auto, white or
 		black; auto is white with a dark scheme and black with a light one. <code>click_effect</code>
 		(ewe 0.60, default true): the pointer shrinks a little while you press a mouse button. It rests
 		in games, over a fullscreen window and with Reduce motion, and an app that draws its own
