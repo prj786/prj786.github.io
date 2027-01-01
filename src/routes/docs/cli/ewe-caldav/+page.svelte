@@ -15,13 +15,20 @@
 	<title>ewe-caldav — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe-caldav reads upcoming events from the Nextcloud account over plain CalDAV — no vendor API and no extra scope — for the shell's calendar widget."
+		content="ewe-caldav reads upcoming events from the Nextcloud account over plain CalDAV — no vendor API and no extra scope — for the shell's calendar widget on a machine without Calendar."
 	/>
 </svelte:head>
 
 <p class="eyebrow">CLI reference</p>
 <h1><code class="title">ewe-caldav</code></h1>
 <p class="lede">The calendar of your account, over plain CalDAV.</p>
+
+<Callout title="Only for a machine without Calendar">
+	<p>
+		From ewe 0.63, <a href="/docs/apps/calendar/">Calendar</a> comes with ewe, and the desktop gets its
+		events from it. ewe-caldav stays for a machine that does not have the app.
+	</p>
+</Callout>
 
 <section>
 	<h2>Why it exists</h2>

@@ -8,30 +8,34 @@
 	<title>Mail and calendar — ewe docs</title>
 	<meta
 		name="description"
-		content="The calendar widget reads your account over CalDAV; your mail is in Mail, from Gmail or any IMAP and SMTP mailbox. Open standards, and no vendor’s permission."
+		content="Your calendars are in Calendar, from Nextcloud, Google or this computer; your mail is in Mail, from Gmail or any IMAP and SMTP mailbox."
 	/>
 </svelte:head>
 
 <p class="eyebrow">Your account</p>
 <h1>Mail and calendar.</h1>
 <p class="lede">
-	Two cards in the desktop, open standards behind them. Neither needs an application
-	registration, a review, or anyone’s permission.
+	Two apps on the desktop, open standards behind them. Your Nextcloud and your mailbox need no
+	application registration and nobody’s permission. Google is optional, with a client of your own.
 </p>
 
 <section>
-	<h2>Calendar — CalDAV</h2>
+	<h2>Calendar</h2>
 	<p>
-		The calendar widget reads upcoming events from the Nextcloud account you are already signed in
-		to, over plain CalDAV. No extra scope and no vendor interface: the credential is the same app
-		password, and recurring events are expanded by the server.
+		From ewe 0.63, <a href="/docs/apps/calendar/">Calendar</a> comes with the desktop. It reads and
+		changes your Nextcloud calendars, your Google calendars (with
+		<a href="/docs/account/google/">your own client</a>) and calendars on this computer. The bar,
+		Quick settings and the reminders all get their events from it.
 	</p>
 	<p>
-		The last good fetch is cached for a few minutes, and when the server cannot be reached the widget
-		shows that copy rather than going blank.
+		Nextcloud uses the account you are already signed in to, over plain CalDAV, with the same app
+		password. No extra scope and no vendor interface.
 	</p>
-	<Code code={'ewe-caldav events --days 7'} />
-	<p><a href="/docs/cli/ewe-caldav/">The ewe-caldav reference →</a></p>
+	<Code code={'ewe-calendar --agenda --days 7'} />
+	<p>
+		On a machine without Calendar, the widget reads upcoming events with
+		<a href="/docs/cli/ewe-caldav/">ewe-caldav</a>, and from Google if you connected it.
+	</p>
 </section>
 
 <section>
@@ -73,6 +77,7 @@
 	<ul>
 		<li><a href="/docs/account/nextcloud/">Nextcloud account</a> — the credential both share.</li>
 		<li><a href="/docs/apps/mail/">Mail</a> — the app.</li>
+		<li><a href="/docs/apps/calendar/">Calendar</a> — the app.</li>
 		<li><a href="/docs/one-file/schema/">Schema reference</a> — where the mail accounts are recorded.</li>
 	</ul>
 </section>

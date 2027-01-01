@@ -25,7 +25,7 @@
 	<dl class="rows">
 		<div class="row"><dt>Settings sync</dt><dd>The one file and its backup stamp, in an <code>ewe</code> folder in your account. <a href="/docs/account/settings-sync/">More →</a></dd></div>
 		<div class="row"><dt>Your files</dt><dd>Mounted as a folder, or synced as folder pairs. <a href="/docs/account/folder-sync/">More →</a></dd></div>
-		<div class="row"><dt>Your calendar</dt><dd>Read over CalDAV for the calendar widget. <a href="/docs/account/mail-calendar/">More →</a></dd></div>
+		<div class="row"><dt>Your calendar</dt><dd>Read and changed over CalDAV by <a href="/docs/apps/calendar/">Calendar</a>, which comes with ewe from 0.63. The bar, Quick settings and reminders show its events.</dd></div>
 	</dl>
 	<p>
 		Mail is deliberately separate: <a href="/docs/apps/mail/">Mail</a> shows Gmail and any other

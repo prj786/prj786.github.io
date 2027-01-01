@@ -17,7 +17,7 @@
 	<title>Features — ewe</title>
 	<meta
 		name="description"
-		content="Everything ewe OS does, in short: the installer, the desktop, Web, Safe, Mail, Shaun, Komble, Settings, Sync, seventeen plugins you choose, theming, your Nextcloud account and the quiet system parts."
+		content="Everything ewe OS does, in short: the installer, the desktop, Web, Safe, Mail, Calendar, Shaun, Komble, Settings, Sync, seventeen plugins you choose, theming, your Nextcloud account and the quiet system parts."
 	/>
 </svelte:head>
 
@@ -39,7 +39,7 @@
 		<dl class="rows">
 			<div class="row">
 				<dt><Icon name="hard-drive" size={16} />An installer that asks little</dt>
-				<dd>Keyboard, place, disk, your account, your plugins. ewe decides the rest and shows you everything before it writes a byte. All ten of ewe's apps come with it. <a href="/docs/install/">Install →</a></dd>
+				<dd>Keyboard, place, disk, your account, your plugins. ewe decides the rest and shows you everything before it writes a byte. All eleven of ewe's apps come with it. <a href="/docs/install/">Install →</a></dd>
 			</div>
 			<div class="row">
 				<dt><Icon name="usb" size={16} />Try it first</dt>
@@ -115,6 +115,10 @@
 			<div class="row">
 				<dt><Icon name="mail" size={16} />Mail</dt>
 				<dd>Gmail and any other mailbox in one inbox: read, reply, write, search. <a href="/docs/apps/mail/">More →</a></dd>
+			</div>
+			<div class="row">
+				<dt><Icon name="calendar" size={16} />Calendar</dt>
+				<dd>Your Nextcloud, Google and local calendars in one window, with the bar and reminders fed from it. From ewe 0.63. <a href="/docs/apps/calendar/">More →</a></dd>
 			</div>
 			<div class="row">
 				<dt><Icon name="package" size={16} />Komble</dt>

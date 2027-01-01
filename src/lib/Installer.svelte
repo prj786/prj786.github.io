@@ -12,7 +12,7 @@
 		['Keyboards', 'English (US), Georgian'],
 		['Time zone', 'Asia/Tbilisi — detected'],
 		['Your login', 'you · ewe-laptop'],
-		['ewe’s apps', 'all ten, Safe and Mobile too'],
+		['ewe’s apps', 'all eleven, Safe and Mobile too'],
 		['Plugins', 'Dock · Music · Clipboard & emoji'],
 		['More apps', 'VLC · Spotify (in Komble)']
 	];

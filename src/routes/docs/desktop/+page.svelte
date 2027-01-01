@@ -24,6 +24,7 @@
 		<div class="row"><dt>The bar</dt><dd>Along the top: your workspaces, the window you're in, the clock, and the status of Wi-Fi, sound and battery. Click the status for Quick settings. Too many icons? Settings → Layout → <strong>Fold the extras</strong> tucks the tray and the plugin buttons behind an arrow — click it to show them. Prefer one bar? Layout → Top bar → <strong>Bar and dock: Merged</strong> puts the bar at the bottom, full width, like the Windows taskbar, with the dock's apps and workspaces on its left.</dd></div>
 		<div class="row"><dt>The launcher</dt><dd><kbd>Super</kbd>+<kbd>D</kbd>. Type to find an app, a file or a folder. Press the key again to close it.</dd></div>
 		<div class="row"><dt>Quick settings</dt><dd><kbd>Super</kbd>+<kbd>N</kbd>. Wi-Fi, Bluetooth, sound, Do not disturb, your calendar, your notifications, the battery, and lock, sign out or shut down. <a href="#quick-settings">More below →</a></dd></div>
+		<div class="row"><dt>Your calendar</dt><dd><kbd>Super</kbd>+<kbd>C</kbd> opens <a href="/docs/apps/calendar/">Calendar</a>, which comes with ewe from 0.63. The bar, Quick settings and your reminders show its events.</dd></div>
 		<div class="row"><dt>Notifications</dt><dd>They pop up in the corner, with buttons and a reply field when the app offers them, and wait in Quick settings until you clear them.</dd></div>
 		<div class="row"><dt>The dock</dt><dd>Optional — it's a plugin. <a href="/docs/plugins/built-in/#dock">Get the dock →</a></dd></div>
 		<div class="row"><dt>App and file icons</dt><dd>They are painted in your color scheme, and folders take your accent. Pick another scheme in Settings and they change with it, in open windows too. In the dock, something in the icon moves when you point at it: a letter comes out of its envelope, the sheep tilts its head.</dd></div>
@@ -40,7 +41,7 @@
 	<dl class="rows">
 		<div class="row"><dt>The top</dt><dd>You and today's date — click your name to open Sync. Then Settings, Lock and Power. (Screenshots: the camera in the bar, or the <kbd>Print</kbd> key.)</dd></div>
 		<div class="row"><dt>Tiles</dt><dd>Wi-Fi, Bluetooth, Do not disturb, Sharing, and the tiles your plugins add. Click a tile to turn it on or off. If it has an arrow, the arrow opens its page.</dd></div>
-		<div class="row"><dt>Shortcuts</dt><dd>A row of small tiles under them: Calendar, and pages your plugins bring that have no tile of their own — your phone, Mail. Click one to open it.</dd></div>
+		<div class="row"><dt>Shortcuts</dt><dd>A row of small tiles under them: Calendar, and pages your plugins bring that have no tile of their own — your phone, Mail. Click one to open it. On the Calendar page, an event or a day opens in <a href="/docs/apps/calendar/">Calendar</a>, and the top has <em>New event</em> and <em>Open Calendar</em>.</dd></div>
 		<div class="row"><dt>Sound and brightness</dt><dd>Two sliders. The arrow beside the volume picks where the sound plays.</dd></div>
 		<div class="row"><dt>Notifications</dt><dd>The latest ones, right there. <em>Show all</em> opens the full list, <em>Clear all</em> empties it.</dd></div>
 		<div class="row"><dt>Battery</dt><dd>At the bottom on a laptop: the charge, and the power mode — power saver, balanced or performance.</dd></div>

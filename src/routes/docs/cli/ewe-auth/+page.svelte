@@ -5,8 +5,8 @@
 	import PageNav from '$lib/docs/PageNav.svelte';
 
 	const verbs = [
-		{ cmd: 'status', does: 'Whether a client is configured, the keyring is reachable, and who is signed in. Also whether Gmail may only be read or may also be changed and sent.', prints: 'configured, client, keyring, signed_in, profile, scopes, mail' },
-		{ cmd: 'login', args: '[--with-mail] [--with-drive]', does: 'One browser consent. The extra flags request the Gmail and Drive scopes alongside the base ones. With your own client, Gmail is asked for with the permission to organise and send, which Mail needs.', prints: 'the result, with the profile' },
+		{ cmd: 'status', does: 'Whether a client is configured, the keyring is reachable, and who is signed in. Also whether Gmail may only be read or may also be changed and sent, and the same for Google Calendar (calendar: none, read or full).', prints: 'configured, client, keyring, signed_in, profile, scopes, mail, calendar' },
+		{ cmd: 'login', args: '[--with-mail] [--with-drive]', does: 'One browser consent. The extra flags request the Gmail and Drive scopes alongside the base ones. With your own client, Gmail is asked for with the permission to organise and send, which Mail needs, and for the calendar.events permission, which Calendar needs to add and change events (from ewe 0.63).', prints: 'the result, with the profile' },
 		{ cmd: 'token', args: '[--json]', does: 'A valid access token, refreshed under a lock when it has expired. A bare line unless --json.', prints: 'the access token' },
 		{ cmd: 'refresh', does: 'Like token, but always JSON and never trusting the runtime cache without checking expiry.', prints: 'the token and its expiry' },
 		{ cmd: 'logout', does: 'Revoke at Google, then clear the keyring entry and every cache.', prints: 'ok' },
@@ -18,7 +18,7 @@
 	<title>ewe-auth — ewe docs</title>
 	<meta
 		name="description"
-		content="ewe-auth is the optional Google broker in ewe. It does nothing until you supply your own OAuth client, and then adds Gmail notifications and a Drive folder — never sync."
+		content="ewe-auth is the optional Google broker in ewe. It does nothing until you supply your own OAuth client, and then adds Gmail, Google Calendar and a Drive folder — never sync."
 	/>
 </svelte:head>
 
@@ -36,14 +36,14 @@
 	</p>
 	<p>
 		When you do supply one, this is the broker for it: one consent screen and one sign-out for the
-		whole desktop. Mail and the Drive folder ask it for a short-lived access token instead
+		whole desktop. Mail, Calendar and the Drive folder ask it for a short-lived access token instead
 		of each performing their own OAuth.
 	</p>
 	<Callout type="warning">
 		<p>
-			Google is an extra, never the account. Settings sync, your calendar and your files come from
-			<a href="/docs/account/nextcloud/">your Nextcloud</a>; this adds Gmail in Mail and a
-			Drive folder on top.
+			Google is an extra, never the account. Settings sync and your files come from
+			<a href="/docs/account/nextcloud/">your Nextcloud</a>; this adds Gmail in Mail, Google
+			Calendar in Calendar and a Drive folder on top.
 		</p>
 	</Callout>
 </section>

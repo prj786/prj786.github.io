@@ -1,6 +1,6 @@
 <script>
 	import { ISSUES } from '$lib/nav.js';
-	const UPDATED = '14 December 2026';
+	const UPDATED = '1 January 2027';
 </script>
 
 <svelte:head>
@@ -76,8 +76,9 @@
 			<div class="row">
 				<dt>Calendar</dt>
 				<dd>
-					Your upcoming events are read over CalDAV and shown in your own Quick settings, with local
-					reminder notifications. Read-only.
+					Calendar, which comes with ewe from 0.63, reads your events over CalDAV and writes the ones
+					you add, change or delete. Your bar, Quick settings and local reminders show them. It never
+					mails anybody, and nothing an event says is run or fetched.
 				</dd>
 			</div>
 			<div class="row">
@@ -152,6 +153,20 @@
 				</dd>
 			</div>
 			<div class="row">
+				<dt><code>calendar.readonly</code></dt>
+				<dd>
+					The list of your Google calendars and their events, shown on your own computer.
+				</dd>
+			</div>
+			<div class="row">
+				<dt><code>calendar.events</code></dt>
+				<dd>
+					So that Calendar can add, change and delete the events you ask it to (from ewe 0.63). It
+					sends no invitations or updates to guests. A connection made before this permission stays
+					read only until you reconnect Google once in Sync.
+				</dd>
+			</div>
+			<div class="row">
 				<dt><code>gmail.modify</code></dt>
 				<dd>
 					Your Gmail, in Mail on your own computer: reading, replying, writing, archiving,
@@ -211,8 +226,11 @@
 			<div class="row">
 				<dt>Local caches</dt>
 				<dd>
-					Calendar events and your mail are cached on your machine (mail in <code>~/.cache/ewe-mail/mail.sqlite</code>) so the desktop works offline.
-					Signing out deletes them.
+					Calendar events and your mail are cached on your machine (events in
+					<code>~/.cache/ewe-calendar/calendar.sqlite</code>, mail in <code>~/.cache/ewe-mail/mail.sqlite</code>) so the desktop works offline.
+					Signing out deletes them. Calendar changes not sent yet wait in
+					<code>~/.local/state/ewe-calendar/queue.sqlite</code>, and calendars that live only on this
+					computer are your own files in <code>~/.local/share/ewe-calendar/</code>.
 				</dd>
 			</div>
 			<div class="row">
