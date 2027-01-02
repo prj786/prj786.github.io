@@ -277,6 +277,29 @@ exec = "kitty"`} copyable={false} />
 </section>
 
 <section>
+	<h2 id="apps-ewe-calendar"><code>[apps.ewe-calendar]</code></h2>
+	<p>
+		The settings of <a href="/docs/apps/calendar/">Calendar</a>, from ewe 0.63. No event and no secret.
+	</p>
+	<dl class="rows">
+		<div class="row"><dt><code>week_start</code></dt><dd><code>monday</code>, <code>saturday</code> or <code>sunday</code>. Unset: as your region has it.</dd></div>
+		<div class="row"><dt><code>clock</code></dt><dd><code>24h</code> or <code>12h</code>. Unset: as your region has it.</dd></div>
+		<div class="row"><dt><code>week_numbers</code></dt><dd>ISO week numbers. Default <code>true</code>.</dd></div>
+		<div class="row"><dt><code>shade_off_hours</code></dt><dd>Tint before 09:00, after 18:00 and on weekends. Default <code>true</code>.</dd></div>
+		<div class="row"><dt><code>default_reminder</code></dt><dd>Minutes before a new event; <code>-1</code> for none. Default <code>15</code>.</dd></div>
+		<div class="row"><dt><code>default_calendar</code></dt><dd>The id of the calendar new events go to. Unset: the first one that can be written.</dd></div>
+		<div class="row"><dt><code>hidden</code></dt><dd>A list of the ids of calendars switched off.</dd></div>
+	</dl>
+	<Code
+		code={`[apps.ewe-calendar]
+week_start = "monday"
+clock = "24h"
+default_reminder = 10`}
+		copyable={false}
+	/>
+</section>
+
+<section>
 	<h2><code>[plugins]</code></h2>
 	<p>
 		Shell plugins — the ones that ship with ewe and the ones from a git URL — written by

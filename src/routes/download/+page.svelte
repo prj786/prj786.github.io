@@ -105,7 +105,7 @@
 			<li><span class="n">6</span><div><h3>Your login</h3><p>Your name, a username, a password typed twice so a typo can't lock you out, and a name for the computer. The screen tells you right away if a name won't work.</p></div></li>
 			<li><span class="n">7</span><div><h3>Your ewe account</h3><p>Optional. Sign in to your Nextcloud and your settings, folders and apps come back with you — or skip it.</p></div></li>
 			<li><span class="n">8</span><div><h3>Plugins</h3><p>The dock, Safe, Shaun, music, mail and <a href="/docs/plugins/built-in/">twelve more</a> — the plugins ewe ships but does not install until you ask. Nothing is pre-checked; Komble has every one of them later.</p></div></li>
-			<li><span class="n">9</span><div><h3>Apps</h3><p>All ten of ewe's apps come with every install: Web, Files, Player, Viewer, Mail, Safe, Mobile, Sync, Settings and Komble. Nothing to tick. Then, if you like, popular apps for day one. The ones from Arch's repositories install with the system; the rest wait in Komble after you sign in, so nothing is built from the AUR without you looking.</p></div></li>
+			<li><span class="n">9</span><div><h3>Apps</h3><p>All eleven of ewe's apps come with every install: Web, Files, Player, Viewer, Mail, Calendar, Safe, Mobile, Sync, Settings and Komble. Nothing to tick. Then, if you like, popular apps for day one. The ones from Arch's repositories install with the system; the rest wait in Komble after you sign in, so nothing is built from the AUR without you looking.</p></div></li>
 			<li><span class="n">10</span><div><h3>Summary</h3><p>Everything you chose, ewe's apps, plugins and apps included, and everything ewe decided. The only install button in the flow sits at the bottom, always in sight, and names the disk it erases.</p></div></li>
 			<li><span class="n">11</span><div><h3>Install</h3><p>A progress bar that says what it is doing, in words — the system, ewe and its apps, an update, your language, plugins and apps. Then <em>Restart now</em>. Pull the stick when the screen goes dark.</p></div></li>
 		</ol>
@@ -161,7 +161,7 @@
 		</p>
 		<Command value="sudo pacman -S ewe ewe-safe ewe-mobile" />
 		<p>
-			That pulls the whole desktop, ewe's ten apps and their dependencies onto your existing system,
+			That pulls the whole desktop, ewe's eleven apps and their dependencies onto your existing system,
 			but not the installer's decisions, since your disk layout is already yours. Safe and
 			Mobile are the two apps the <code>ewe</code> package doesn't bring by itself: leave them out if
 			you don't want them. Then <code>ewe-setup</code> deploys it for your user,

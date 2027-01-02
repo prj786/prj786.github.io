@@ -10,7 +10,7 @@
 	<title>Install ewe — ewe docs</title>
 	<meta
 		name="description"
-		content="Install ewe OS from the ISO: your language first, about ten minutes, all ten of ewe's apps plus the plugins and apps you want, and the disk you choose is erased. Plus the headless path and adding ewe to an existing Arch install."
+		content="Install ewe OS from the ISO: your language first, about ten minutes, all eleven of ewe's apps plus the plugins and apps you want, and the disk you choose is erased. Plus the headless path and adding ewe to an existing Arch install."
 	/>
 </svelte:head>
 
@@ -46,7 +46,7 @@
 		<div class="row"><dt>Your login</dt><dd>Your name (optional), a user name, the password twice — a typo would lock you out — and a computer name. A user name starts with a letter; a computer name is lowercase letters, digits and dashes. The screen says what is wrong as you type, and Next waits.</dd></div>
 		<div class="row"><dt>Your ewe account</dt><dd>Optional: sign in to your Nextcloud, and the settings, folders and apps of your other ewe computer come back. Skip it and sign in later from Sync.</dd></div>
 		<div class="row"><dt>Plugins</dt><dd>The seventeen plugins that ship with ewe — the dock, Safe in the bar, Shaun, music, mail, Cast to TV and more. Nothing is ticked; pick what you want, or nothing — <strong>Komble → Plugins</strong> has all of them later. <a href="/docs/plugins/built-in/">What each one is →</a></dd></div>
-		<div class="row"><dt>Apps</dt><dd>One line first: every install comes with all ten of ewe's apps — Web, Files, Player, Viewer, Mail, Safe, Mobile, Sync, Settings and Komble. Nothing to tick. Then, optional: popular apps for day one, from Komble's list. Apps from Arch's repositories install with the system (Steam also turns on 32-bit support). Apps from the AUR or AppImages wait in <strong>Komble → For you</strong> after you sign in: the installer never builds them, so you review each one first.</dd></div>
+		<div class="row"><dt>Apps</dt><dd>One line first: every install comes with all eleven of ewe's apps — Web, Files, Player, Viewer, Mail, Calendar, Safe, Mobile, Sync, Settings and Komble. Nothing to tick. Then, optional: popular apps for day one, from Komble's list. Apps from Arch's repositories install with the system (Steam also turns on 32-bit support). Apps from the AUR or AppImages wait in <strong>Komble → For you</strong> after you sign in: the installer never builds them, so you review each one first.</dd></div>
 		<div class="row"><dt>Summary</dt><dd>Everything you chose, ewe's apps, plugins and apps included, and the decided stack. The only install button, <em>Erase /dev/… and install ewe</em>, sits at the bottom, always in sight.</dd></div>
 		<div class="row"><dt>Install</dt><dd>A last connectivity check, then a progress bar that names each step in words — the base system, ewe and its apps, an update so the first boot owes none, your language's typing and spelling, your plugins and apps — then <em>ewe is installed</em> and <em>Restart now</em>. If a step fails it says why and offers <em>Try again</em>. If the connection drops before anything was written, it says so and sends you back to Network. A plugin or app that could not be installed never fails the install: the Done screen names it and says where to get it.</dd></div>
 	</dl>
@@ -78,7 +78,7 @@ ewe-install --addons ewe.dock,ewe.clipboard     # the plugins decided up front`}
 		greeter, boot splash, hibernation — as your user, never with <code>sudo</code>:
 	</p>
 	<Code
-		code={`sudo pacman -S ewe ewe-safe ewe-mobile             # the desktop, ewe's ten apps and dependencies
+		code={`sudo pacman -S ewe ewe-safe ewe-mobile             # the desktop, ewe's eleven apps and dependencies
 ewe-setup                                          # deploy it for your user
 bash /usr/share/ewe/install.sh --no-packages       # the system side; it asks for sudo where needed
 ewe-plugin install ewe.dock                        # the plugins you want, one by one`}

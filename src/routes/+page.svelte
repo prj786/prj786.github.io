@@ -18,7 +18,7 @@
 		['globe', 'Your place', 'Timezone detected — two providers have to agree — and how dates and numbers look.'],
 		['hard-drive', 'Which disk', "The whole disk is erased, and you're told so twice."],
 		['circle-user', 'Who you are', 'Name, a password typed twice, a name for the computer — and your ewe account, if you have one.'],
-		['puzzle', 'Plugins and apps', 'ewe’s ten apps come with every install. Then the dock, Shaun and more, and apps for day one — nothing ticked.']
+		['puzzle', 'Plugins and apps', 'ewe’s eleven apps come with every install. Then the dock, Shaun and more, and apps for day one — nothing ticked.']
 	];
 
 	// Two accents through the same engine /theming/ runs live, derived at
@@ -200,7 +200,7 @@
 		<h2>It asks six things.</h2>
 		<p>
 			Everything technical is decided by ewe, and shown to you on one summary screen before anything
-			is written. All ten of ewe's own apps come with every install. The last questions are which of
+			is written. All eleven of ewe's own apps come with every install. The last questions are which of
 			the seventeen built-in plugins and which other apps you want — none is ticked for you.
 		</p>
 	</div>
@@ -222,7 +222,7 @@
 		<p class="eyebrow">What you get</p>
 		<h2>A desktop, not a starting point.</h2>
 		<p>
-			The desktop, a browser, a password manager, a software store and settings — all made by ewe,
+			The desktop, a browser, a password manager, a calendar, a software store and settings — all made by ewe,
 			all matching. Then the plugins you choose. Nothing to assemble.
 		</p>
 	</div>
@@ -274,6 +274,12 @@
 			<p>Gmail and any other mailbox in one inbox. Read, reply, write and search, with an Undo for every send.</p>
 			<span class="go">Mail <Icon name="arrow-right" size={14} /></span>
 		</a>
+		<a class="card act tile" href="/docs/apps/calendar/">
+			<span class="ico"><Icon name="calendar" size={18} /></span>
+			<h3>Calendar</h3>
+			<p>Nextcloud, Google and calendars on this computer. Drag to move, undo a change, work offline. From ewe 0.63.</p>
+			<span class="go">Calendar <Icon name="arrow-right" size={14} /></span>
+		</a>
 		<a class="card act tile" href="/theming/">
 			<span class="ico"><Icon name="palette" size={18} /></span>
 			<h3>Your colors, everywhere</h3>
@@ -285,7 +291,7 @@
 			{/each}
 			<span class="go">How theming works <Icon name="arrow-right" size={14} /></span>
 		</a>
-		<a class="card act tile wide" href="/docs/apps/shaun/">
+		<a class="card act tile" href="/docs/apps/shaun/">
 			<span class="ico"><Icon name="message-circle" size={18} /></span>
 			<h3>Shaun, your companion</h3>
 			<p>
